@@ -3,10 +3,11 @@
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![License: CC BY 4.0](https://img.shields.io/badge/data%20%26%20manuscript-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-green.svg)](scripts/requirements.txt)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7658--6561-A6CE39.svg)](https://orcid.org/0009-0007-7658-6561)
 
 **Genetic Dissection of the 14q22.1 (TXNDC16–ERO1A) Locus for Human 6-Bromotryptophan: Conditional Regression, eQTL Colocalization, and Trans-Ancestry Design**
 
-**Author:** Gilboda (@gilboda1), **Ph.D.** · **Version 1.0.0 · 업데이트: 2026-12-26 14:23 KST** · **Status:** computational preprint (not peer reviewed; no new wet-lab data)
+**Author:** Gilboda (@gilboda1), **Ph.D.** · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561) · **Version 1.0.0 · 업데이트: 2026-12-26 19:10 KST** · **Status:** computational preprint (not peer reviewed; no new wet-lab data)
 
 **Builds on (prior work):** Gilboda (@gilboda1), *ERFAD–ERp90–FAD–NADPH holo complex at Claude Conjecture #292*, v1.3.0, Zenodo. **DOI: [`10.5281/zenodo.25646247`](https://doi.org/10.5281/zenodo.25646247)** · **Concept DOI:** [`10.5281/zenodo.25646246`](https://doi.org/10.5281/zenodo.25646246). The prior work established the ERFAD–ERp90 holoprotein context and the European LD between `ERO1A` `rs145600547` and `TXNDC16` `rs117463339`; this repository adds direct regional summary-statistic reanalysis, approximate conditional/stepwise regression, blood eQTL/coloc, L2G, gnomAD and trans-ancestry design.
 
@@ -102,6 +103,8 @@ Coordinates are GRCh38. Effect alleles and other alleles follow the source analy
 
 **Version DOI:** [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942) (v1.0.0) · **Concept DOI:** [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941) · **Zenodo record:** [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942). **Prior work DOI:** [`10.5281/zenodo.25646247`](https://doi.org/10.5281/zenodo.25646247) (v1.3.0) · **Concept DOI:** [`10.5281/zenodo.25646246`](https://doi.org/10.5281/zenodo.25646246).
 
+**Author ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+
 ---
 
 ## Licence and data attribution
@@ -114,7 +117,7 @@ Coordinates are GRCh38. Effect alleles and other alleles follow the source analy
 
 ## 국문 요약
 
-**「14q22.1(TXNDC16–ERO1A) 6-브로모트립토판 유전신호의 미세해부: 조건부 회귀·eQTL 공동위치·범인종 설계」** — Gilboda (@gilboda1), **Ph.D.** · v1.0.0 · **업데이트: 2026-12-26 14:23 KST** · 제2편 공식 DOI **`10.5281/zenodo.25647942`**(Concept `10.5281/zenodo.25647941`, Zenodo record `https://zenodo.org/records/25647942`) · 제1편 공식 DOI **`10.5281/zenodo.25646247`**(v1.3.0, Concept `10.5281/zenodo.25646246`)의 후속 독립 프리프린트.
+**「14q22.1(TXNDC16–ERO1A) 6-브로모트립토판 유전신호의 미세해부: 조건부 회귀·eQTL 공동위치·범인종 설계」** — Gilboda (@gilboda1), **Ph.D.** · ORCID 0009-0007-7658-6561 · v1.0.0 · **업데이트: 2026-12-26 19:10 KST** · 제2편 공식 DOI **`10.5281/zenodo.25647942`**(Concept `10.5281/zenodo.25647941`, Zenodo record `https://zenodo.org/records/25647942`) · 제1편 공식 DOI **`10.5281/zenodo.25646247`**(v1.3.0, Concept `10.5281/zenodo.25646246`)의 후속 독립 프리프린트.
 
 ### 핵심 결론
 
