@@ -1,0 +1,413 @@
+{
+ "GCST90264725": {
+  "initial_sample_size": "4,956 European ancestry individuals",
+  "replication_sample_size": "NA",
+  "gxe": false,
+  "gxg": false,
+  "snp_count": 7723738,
+  "imputed": true,
+  "pooled": false,
+  "accession_id": "GCST90264725",
+  "full_summary_stats_available": true,
+  "pubmed_id": 37277652,
+  "platforms": "Illumina [7723738] (imputed)",
+  "disease_trait": "Plasma 6-bromotryptophan levels in chronic kidney disease",
+  "genotyping_technologies": [
+   "Genome-wide genotyping array"
+  ],
+  "efo_traits": [
+   {
+    "efo_id": "EFO_0800099",
+    "efo_trait": "6-bromotryptophan measurement"
+   }
+  ],
+  "discovery_ancestry": [
+   "4956 European (NR)"
+  ],
+  "replication_ancestry": [],
+  "full_summary_stats": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90264001-GCST90265000/GCST90264725",
+  "terms_of_license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "bg_efo_traits": [
+   {
+    "efo_id": "MONDO_0005300",
+    "efo_trait": "chronic kidney disease"
+   }
+  ],
+  "cohort": [
+   "GCKD"
+  ],
+  "array_manufacturer": [
+   "Illumina"
+  ],
+  "_links": {
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90264725"
+   },
+   "ancestries": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90264725/ancestries{?sort,direction}",
+    "templated": true
+   }
+  }
+ },
+ "GCST90616200": {
+  "initial_sample_size": "2,392 European ancestry individuals",
+  "replication_sample_size": "NA",
+  "gxe": false,
+  "gxg": false,
+  "snp_count": 10448203,
+  "imputed": true,
+  "pooled": false,
+  "accession_id": "GCST90616200",
+  "full_summary_stats_available": true,
+  "pubmed_id": 40789849,
+  "platforms": "NR [10448203] (imputed)",
+  "disease_trait": "6-bromotryptophan metabolite level",
+  "genotyping_technologies": [
+   "Genome-wide genotyping array"
+  ],
+  "efo_traits": [
+   {
+    "efo_id": "EFO_0800099",
+    "efo_trait": "6-bromotryptophan measurement"
+   }
+  ],
+  "discovery_ancestry": [
+   "2392 European (U.S.)"
+  ],
+  "replication_ancestry": [],
+  "full_summary_stats": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90616001-GCST90617000/GCST90616200",
+  "terms_of_license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "bg_efo_traits": [],
+  "cohort": [
+   "Knight_ADRC"
+  ],
+  "array_manufacturer": [],
+  "_links": {
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90616200"
+   },
+   "ancestries": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90616200/ancestries{?sort,direction}",
+    "templated": true
+   }
+  }
+ },
+ "GCST90607828": {
+  "initial_sample_size": "417 African American or Afro-Caribbean individuals",
+  "replication_sample_size": "NA",
+  "gxe": false,
+  "gxg": false,
+  "snp_count": 10448203,
+  "imputed": true,
+  "pooled": false,
+  "accession_id": "GCST90607828",
+  "full_summary_stats_available": true,
+  "pubmed_id": 40789849,
+  "platforms": "NR [10448203] (imputed)",
+  "disease_trait": "6-bromotryptophan metabolite level",
+  "genotyping_technologies": [
+   "Genome-wide genotyping array"
+  ],
+  "efo_traits": [
+   {
+    "efo_id": "EFO_0800099",
+    "efo_trait": "6-bromotryptophan measurement"
+   }
+  ],
+  "discovery_ancestry": [
+   "417 African American or Afro-Caribbean (U.S.)"
+  ],
+  "replication_ancestry": [],
+  "full_summary_stats": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90607001-GCST90608000/GCST90607828",
+  "terms_of_license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "bg_efo_traits": [],
+  "cohort": [
+   "Knight_ADRC"
+  ],
+  "array_manufacturer": [],
+  "_links": {
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90607828"
+   },
+   "ancestries": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90607828/ancestries{?sort,direction}",
+    "templated": true
+   }
+  }
+ },
+ "GCST90203629": {
+  "initial_sample_size": "107 South Asian ancestry individuals",
+  "replication_sample_size": "NA",
+  "gxe": false,
+  "gxg": false,
+  "snp_count": 4390292,
+  "imputed": true,
+  "pooled": false,
+  "accession_id": "GCST90203629",
+  "full_summary_stats_available": true,
+  "pubmed_id": 36635386,
+  "platforms": "Affymetrix [4390292] (imputed)",
+  "disease_trait": "6-bromotryptophan levels",
+  "genotyping_technologies": [
+   "Genome-wide genotyping array"
+  ],
+  "efo_traits": [
+   {
+    "efo_id": "EFO_0800099",
+    "efo_trait": "6-bromotryptophan measurement"
+   }
+  ],
+  "discovery_ancestry": [
+   "107 South Asian (Canada)"
+  ],
+  "replication_ancestry": [],
+  "full_summary_stats": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90203001-GCST90204000/GCST90203629",
+  "terms_of_license": "https://www.ebi.ac.uk/about/terms-of-use/",
+  "bg_efo_traits": [],
+  "cohort": [
+   "CLSA"
+  ],
+  "array_manufacturer": [
+   "Affymetrix"
+  ],
+  "_links": {
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90203629"
+   },
+   "ancestries": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90203629/ancestries{?sort,direction}",
+    "templated": true
+   }
+  }
+ },
+ "GCST90201597": {
+  "initial_sample_size": "60 African ancestry individuals",
+  "replication_sample_size": "NA",
+  "gxe": false,
+  "gxg": false,
+  "snp_count": 7469754,
+  "imputed": true,
+  "pooled": false,
+  "accession_id": "GCST90201597",
+  "full_summary_stats_available": true,
+  "pubmed_id": 36635386,
+  "platforms": "Affymetrix [7469754] (imputed)",
+  "disease_trait": "6-bromotryptophan levels",
+  "genotyping_technologies": [
+   "Genome-wide genotyping array"
+  ],
+  "efo_traits": [
+   {
+    "efo_id": "EFO_0800099",
+    "efo_trait": "6-bromotryptophan measurement"
+   }
+  ],
+  "discovery_ancestry": [
+   "60 African unspecified (Canada)"
+  ],
+  "replication_ancestry": [],
+  "full_summary_stats": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90201001-GCST90202000/GCST90201597",
+  "terms_of_license": "https://www.ebi.ac.uk/about/terms-of-use/",
+  "bg_efo_traits": [],
+  "cohort": [
+   "CLSA"
+  ],
+  "array_manufacturer": [
+   "Affymetrix"
+  ],
+  "_links": {
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90201597"
+   },
+   "ancestries": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90201597/ancestries{?sort,direction}",
+    "templated": true
+   }
+  }
+ },
+ "GCST90200201": {
+  "initial_sample_size": "8,214 European ancestry individuals",
+  "replication_sample_size": "NA",
+  "gxe": false,
+  "gxg": false,
+  "snp_count": 15428572,
+  "imputed": true,
+  "pooled": false,
+  "accession_id": "GCST90200201",
+  "full_summary_stats_available": true,
+  "pubmed_id": 36635386,
+  "platforms": "Affymetrix [15428572] (imputed)",
+  "disease_trait": "6-bromotryptophan levels",
+  "genotyping_technologies": [
+   "Genome-wide genotyping array"
+  ],
+  "efo_traits": [
+   {
+    "efo_id": "EFO_0800099",
+    "efo_trait": "6-bromotryptophan measurement"
+   }
+  ],
+  "discovery_ancestry": [
+   "8214 European (Canada)"
+  ],
+  "replication_ancestry": [],
+  "full_summary_stats": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90200001-GCST90201000/GCST90200201",
+  "terms_of_license": "https://www.ebi.ac.uk/about/terms-of-use/",
+  "bg_efo_traits": [],
+  "cohort": [
+   "CLSA"
+  ],
+  "array_manufacturer": [
+   "Affymetrix"
+  ],
+  "_links": {
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90200201"
+   },
+   "ancestries": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90200201/ancestries{?sort,direction}",
+    "templated": true
+   }
+  }
+ },
+ "GCST90300572": {
+  "initial_sample_size": "2,431 European, Hispanic or African American individuals",
+  "replication_sample_size": "up to 2,466 African American individuals, up to 15,619 European ancestry individuals, 1,734 Hispanic ancestry children",
+  "gxe": false,
+  "gxg": false,
+  "snp_count": 15660619,
+  "imputed": false,
+  "pooled": false,
+  "accession_id": "GCST90300572",
+  "full_summary_stats_available": false,
+  "pubmed_id": 37253714,
+  "platforms": "Illumina [15660619]",
+  "disease_trait": "Metabolite levels (6-bromotryptophan)",
+  "genotyping_technologies": [
+   "Genome-wide sequencing"
+  ],
+  "efo_traits": [
+   {
+    "efo_id": "EFO_0800099",
+    "efo_trait": "6-bromotryptophan measurement"
+   }
+  ],
+  "discovery_ancestry": [
+   "2431 African American or Afro-Caribbean,European,Hispanic or Latin American (NR, U.S.)"
+  ],
+  "replication_ancestry": [
+   "1734 Hispanic or Latin American (NR)",
+   "15619 European (NR, U.S.)",
+   "2466 African American or Afro-Caribbean (U.S.)"
+  ],
+  "full_summary_stats": "NA",
+  "terms_of_license": "https://www.ebi.ac.uk/about/terms-of-use/",
+  "bg_efo_traits": [],
+  "cohort": [
+   "ARIC",
+   "HCHS",
+   "SOL",
+   "FHS",
+   "CHS",
+   "MESA"
+  ],
+  "array_manufacturer": [
+   "Illumina"
+  ],
+  "_links": {
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90300572"
+   },
+   "ancestries": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90300572/ancestries{?sort,direction}",
+    "templated": true
+   }
+  }
+ },
+ "GCST90102849": {
+  "initial_sample_size": "8,809 European ancestry individuals",
+  "replication_sample_size": "NA",
+  "gxg": false,
+  "snp_count": 10000000,
+  "imputed": true,
+  "accession_id": "GCST90102849",
+  "full_summary_stats_available": false,
+  "pubmed_id": 35050183,
+  "platforms": "Affymetrix [10000000] (imputed)",
+  "disease_trait": "5-bromotryptophan levels",
+  "genotyping_technologies": [
+   "Genome-wide genotyping array"
+  ],
+  "efo_traits": [
+   {
+    "efo_id": "EFO_0800099",
+    "efo_trait": "6-bromotryptophan measurement"
+   }
+  ],
+  "discovery_ancestry": [
+   "8809 European (NR)"
+  ],
+  "replication_ancestry": [],
+  "full_summary_stats": "NA",
+  "terms_of_license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "bg_efo_traits": [],
+  "cohort": [
+   "BRRD"
+  ],
+  "array_manufacturer": [
+   "Affymetrix"
+  ],
+  "_links": {
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90102849"
+   },
+   "ancestries": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90102849/ancestries{?sort,direction}",
+    "templated": true
+   }
+  }
+ },
+ "GCST90139518": {
+  "initial_sample_size": "6,136 Finnish ancestry individuals",
+  "replication_sample_size": "NA",
+  "gxg": false,
+  "snp_count": 16000000,
+  "imputed": true,
+  "accession_id": "GCST90139518",
+  "full_summary_stats_available": false,
+  "pubmed_id": 35347128,
+  "platforms": "NR [16000000] (imputed)",
+  "disease_trait": "6-bromotryptophan levels",
+  "genotyping_technologies": [
+   "Genome-wide sequencing",
+   "Genome-wide genotyping array",
+   "Exome-wide sequencing"
+  ],
+  "efo_traits": [
+   {
+    "efo_id": "EFO_0800099",
+    "efo_trait": "6-bromotryptophan measurement"
+   }
+  ],
+  "discovery_ancestry": [
+   "6136 European (Finland)"
+  ],
+  "replication_ancestry": [],
+  "full_summary_stats": "NA",
+  "terms_of_license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "bg_efo_traits": [],
+  "cohort": [
+   "METSIM"
+  ],
+  "array_manufacturer": [],
+  "_links": {
+   "self": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90139518"
+   },
+   "ancestries": {
+    "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90139518/ancestries{?sort,direction}",
+    "templated": true
+   }
+  }
+ }
+}
