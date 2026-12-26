@@ -1,13 +1,15 @@
 # NOTICE — attribution, source-data terms and licence scope
 
-**Version 1.0.0 · 업데이트: 2026-12-26 13:52 KST**
+**Version 1.0.0 · 업데이트: 2026-12-27 07:58 KST**
 
 ## 1. Scope
 
-This repository contains a **local, computational preprint package** for the reanalysis of public
-6-bromotryptophan GWAS data at 14q22.1. It was prepared on 2026-12-26 (KST) as a local git repository.
-It has **not** been pushed to GitHub, uploaded through a browser, or deposited to Zenodo at the time of
-writing. `CITATION.cff` contains a DOI placeholder; no new DOI has been issued for this package.
+This repository contains a computational preprint package for the reanalysis of public
+6-bromotryptophan GWAS data at 14q22.1 (prepared 2026-12-26 KST). Version 1.0.0 is published on GitHub at
+<https://github.com/jacobach5025-blip/ero1a-txndc16-6bt-finemapping> and archived on Zenodo with Version DOI
+**10.5281/zenodo.25647942** (Concept DOI **10.5281/zenodo.25647941**; record
+<https://zenodo.org/records/25647942>). Author ORCID: **0009-0007-7658-6561**
+(<https://orcid.org/0009-0007-7658-6561>). `CITATION.cff` carries the same DOI and ORCID.
 
 ## 2. Licences
 
@@ -62,5 +64,6 @@ This work builds on and extends:
 
 ## 6. Contact / citation
 
-Use `CITATION.cff` and the BibTeX entry in `README.md`. Replace the DOI placeholder only after a Zenodo deposit
-has actually been issued.
+Use `CITATION.cff` and the BibTeX entry in `README.md`. Cite Version 1.0.0 with Version DOI
+**10.5281/zenodo.25647942** (Concept DOI **10.5281/zenodo.25647941**; <https://doi.org/10.5281/zenodo.25647942>)
+and author ORCID **0009-0007-7658-6561**.
