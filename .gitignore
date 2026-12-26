@@ -1,0 +1,32 @@
+# --- Full GWAS summary statistics / raw genotypes (download separately; see README)
+data/full/
+*.h.tsv.gz
+*.tsv.gz.tbi
+*.vcf.gz
+*.vcf.gz.tbi
+*.bcf
+*.bcf.csi
+*.pgen
+*.pvar
+*.psam
+*.bed
+*.bim
+*.fam
+*.a3m
+*.cif
+*.mmcif
+
+# Keep compact regional extracts shipped for reproduction
+!data/extracts/*.tsv.gz
+
+# --- Python / OS / caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# --- temporary
+*.tmp
+~$*
+*.log
