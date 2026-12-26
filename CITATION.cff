@@ -1,6 +1,6 @@
-# 업데이트: 2026-12-26 13:55 KST
+# 업데이트: 2026-12-26 14:23 KST
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record and the prior ERFAD–ERp90 holo audit it builds on. DOI is a placeholder until a Zenodo deposit is made."
+message: "If you use this manuscript, dataset or code, please cite this record (DOI: 10.5281/zenodo.25647942; Concept DOI: 10.5281/zenodo.25647941; Zenodo record: https://zenodo.org/records/25647942) and the prior ERFAD–ERp90 holo audit it builds on."
 type: software
 title: "Genetic Dissection of the 14q22.1 (TXNDC16–ERO1A) Locus for Human 6-Bromotryptophan: Conditional Regression, eQTL Colocalization, and Trans-Ancestry Design"
 abstract: >-
@@ -35,8 +35,8 @@ keywords:
   - trans-ancestry
   - Claude Conjecture 292
   - 14q22.1
-# DOI PLACEHOLDER — no Zenodo deposit has been made for this v1.0.0 package.
-doi: "10.5281/zenodo.00000000"
+# Version DOI: 10.5281/zenodo.25647942 — Concept DOI (all versions): 10.5281/zenodo.25647941 — Zenodo record: https://zenodo.org/records/25647942
+doi: "10.5281/zenodo.25647942"
 url: "https://github.com/jacobach5025-blip/ero1a-txndc16-6bt-finemapping"
 references:
   - type: generic

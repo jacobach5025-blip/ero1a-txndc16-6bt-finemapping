@@ -6,11 +6,13 @@
 
 **Genetic Dissection of the 14q22.1 (TXNDC16–ERO1A) Locus for Human 6-Bromotryptophan: Conditional Regression, eQTL Colocalization, and Trans-Ancestry Design**
 
-**Author:** Gilboda (@gilboda1), **Ph.D.** · **Version 1.0.0 · 업데이트: 2026-12-26 13:52 KST** · **Status:** computational preprint (not peer reviewed; no new wet-lab data)
+**Author:** Gilboda (@gilboda1), **Ph.D.** · **Version 1.0.0 · 업데이트: 2026-12-26 14:23 KST** · **Status:** computational preprint (not peer reviewed; no new wet-lab data)
 
 **Builds on (prior work):** Gilboda (@gilboda1), *ERFAD–ERp90–FAD–NADPH holo complex at Claude Conjecture #292*, v1.3.0, Zenodo. **DOI: [`10.5281/zenodo.25646247`](https://doi.org/10.5281/zenodo.25646247)** · **Concept DOI:** [`10.5281/zenodo.25646246`](https://doi.org/10.5281/zenodo.25646246). The prior work established the ERFAD–ERp90 holoprotein context and the European LD between `ERO1A` `rs145600547` and `TXNDC16` `rs117463339`; this repository adds direct regional summary-statistic reanalysis, approximate conditional/stepwise regression, blood eQTL/coloc, L2G, gnomAD and trans-ancestry design.
 
-> **Local-only package.** This directory is complete locally and initialised as a git repository, but it has **not** been pushed to GitHub, uploaded to a browser, or deposited to Zenodo. `CITATION.cff` leaves `doi:` as a placeholder (to be issued at deposit). Do not treat an external DOI as assigned.
+**This record (v1.0.0):** **DOI: [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942)** · **Concept DOI:** [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941) · **Zenodo record:** [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942)
+
+> **Zenodo archive (v1.0.0).** This package is archived on Zenodo under version DOI [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942) (Concept DOI [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941), record [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942)). `CITATION.cff` carries the same DOI.
 
 ---
 
@@ -49,7 +51,7 @@
 | [`results/stepwise_clsa.csv`](results/stepwise_clsa.csv), [`stepwise_gckd_plasma.csv`](results/stepwise_gckd_plasma.csv), [`stepwise_yang_eur.csv`](results/stepwise_yang_eur.csv) | Stepwise independent signals |
 | [`results/eqtl_interval_key_variants.csv`](results/eqtl_interval_key_variants.csv), [`coloc.csv`](results/coloc.csv), [`gnomad_frequencies.csv`](results/gnomad_frequencies.csv), [`credible_sets_l2g.csv`](results/credible_sets_l2g.csv), [`string_interactions.csv`](results/string_interactions.csv) | Supporting verified tables |
 | [`data/extracts/`](data/extracts/) | Compact regional extracts used for reproduction (≤ 1 Mb windows; 3.0 MB total) |
-| [`CITATION.cff`](CITATION.cff) | Citation metadata (v1.0.0; DOI placeholder; prior-work DOI included) |
+| [`CITATION.cff`](CITATION.cff) | Citation metadata (v1.0.0; DOI 10.5281/zenodo.25647942; prior-work DOI included) |
 | [`LICENSE`](LICENSE), [`LICENSE-DATA`](LICENSE-DATA), [`NOTICE.md`](NOTICE.md) | MIT code; CC BY 4.0 manuscript/tables/figures; attribution and data-source notice |
 | [`.gitignore`](.gitignore) | Excludes full summary-statistics archives, raw genotypes and caches |
 
@@ -94,11 +96,11 @@ Coordinates are GRCh38. Effect alleles and other alleles follow the source analy
   version      = {1.0.0},
   note         = {Computational preprint; not peer reviewed. Builds on the prior
                   ERFAD--ERp90 holo audit, doi:10.5281/zenodo.25646247},
-  doi          = {10.5281/zenodo.XXXXXXXXX}
+  doi          = {10.5281/zenodo.25647942}
 }
 ```
 
-**Version DOI:** placeholder (not yet issued; local-only package). **Prior work DOI:** [`10.5281/zenodo.25646247`](https://doi.org/10.5281/zenodo.25646247) (v1.3.0) · **Concept DOI:** [`10.5281/zenodo.25646246`](https://doi.org/10.5281/zenodo.25646246).
+**Version DOI:** [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942) (v1.0.0) · **Concept DOI:** [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941) · **Zenodo record:** [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942). **Prior work DOI:** [`10.5281/zenodo.25646247`](https://doi.org/10.5281/zenodo.25646247) (v1.3.0) · **Concept DOI:** [`10.5281/zenodo.25646246`](https://doi.org/10.5281/zenodo.25646246).
 
 ---
 
@@ -112,7 +114,7 @@ Coordinates are GRCh38. Effect alleles and other alleles follow the source analy
 
 ## 국문 요약
 
-**「14q22.1(TXNDC16–ERO1A) 6-브로모트립토판 유전신호의 미세해부: 조건부 회귀·eQTL 공동위치·범인종 설계」** — Gilboda (@gilboda1), **Ph.D.** · v1.0.0 · **업데이트: 2026-12-26 13:52 KST** · 제1편 공식 DOI **`10.5281/zenodo.25646247`**(v1.3.0, Concept `10.5281/zenodo.25646246`)의 후속 독립 프리프린트.
+**「14q22.1(TXNDC16–ERO1A) 6-브로모트립토판 유전신호의 미세해부: 조건부 회귀·eQTL 공동위치·범인종 설계」** — Gilboda (@gilboda1), **Ph.D.** · v1.0.0 · **업데이트: 2026-12-26 14:23 KST** · 제2편 공식 DOI **`10.5281/zenodo.25647942`**(Concept `10.5281/zenodo.25647941`, Zenodo record `https://zenodo.org/records/25647942`) · 제1편 공식 DOI **`10.5281/zenodo.25646247`**(v1.3.0, Concept `10.5281/zenodo.25646246`)의 후속 독립 프리프린트.
 
 ### 핵심 결론
 
