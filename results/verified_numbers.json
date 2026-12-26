@@ -1,0 +1,396 @@
+{
+  "meta": {
+    "title": "Genetic Dissection of the 14q22.1 (TXNDC16-ERO1A) Locus for Human 6-Bromotryptophan",
+    "version": "1.0.0",
+    "update": "2026-12-26 13:52 KST",
+    "assembly": "GRCh38",
+    "prior_work_doi": "10.5281/zenodo.25646247"
+  },
+  "gwas_catalog": {
+    "efo_0800099_studies": 9,
+    "eas_6bt_gwas": 0,
+    "afr_6bt_max_n": 417
+  },
+  "lead_variants": {
+    "TXNDC16_Ala180Gly_rs117463339": {
+      "pos": 52514946,
+      "CLSA": {
+        "beta": -0.902,
+        "p": 7.9e-89,
+        "z": -19.98
+      },
+      "GCKD_plasma": {
+        "beta": -0.433,
+        "p": 1.7e-58,
+        "z": -16.12
+      },
+      "Yang_EUR": {
+        "beta": -0.098,
+        "p": 1.6e-17
+      },
+      "METSIM": {
+        "beta": -1.0,
+        "p": 6.8e-100
+      },
+      "gnomADg_EAS": 0.00347,
+      "gnomADg_NFE": 0.03159
+    },
+    "ERO1A_indel_rs145600547": {
+      "pos": 52648632,
+      "CLSA": {
+        "beta": -0.697,
+        "p": 7.9e-59,
+        "z": -16.17
+      },
+      "Yang_EUR": {
+        "beta": -0.066,
+        "p": 5.2e-10
+      },
+      "METSIM": {
+        "beta": -1.0,
+        "p": 8.9e-96
+      },
+      "gnomADg_EAS": 0.02331,
+      "gnomADg_NFE": 0.03698
+    },
+    "TXNDC16_Glu486Ter_rs7155490": {
+      "pos": 52470537,
+      "CLSA_beta": -0.297,
+      "p": 2.8e-46,
+      "gnomADg_EAS": 0.3251
+    },
+    "TXNDC16_Asp564Gly_rs61744423": {
+      "pos": 52457102,
+      "CLSA_beta": -0.418,
+      "p": 2.1e-20,
+      "gnomADg_EAS": 0.0
+    },
+    "TXNDC16_Thr186Ser_rs141268117": {
+      "pos": 52514929,
+      "CLSA_beta": -0.907,
+      "p": 8.8e-07,
+      "gnomADg_EAS": 0.0
+    },
+    "TXNDC16_eQTL_lead_rs113569986": {
+      "pos": 52595817,
+      "CLSA_beta": -0.243,
+      "p": 1.1e-15,
+      "dna": "GPR137C intron"
+    }
+  },
+  "ld": {
+    "rs117463339_rs145600547": {
+      "EUR_r": 0.8677,
+      "EUR_r2": 0.7529,
+      "EUR_n": 525,
+      "EUR_bootstrap_95CI_r": [
+        0.761,
+        0.943
+      ],
+      "EAS_r": 0.4002,
+      "EAS_r2": 0.1602,
+      "EAS_n": 512,
+      "phase3_EUR_r2": 0.721,
+      "phase3_EAS_r2": 0.098
+    }
+  },
+  "conditional": {
+    "CLSA_rs145600547_on_rs117463339": {
+      "r": 0.8677,
+      "z_uncond": -16.172,
+      "z_cond": 2.3476,
+      "p_cond": 0.01889474093708472
+    },
+    "CLSA_rs74520652_on_rs117463339": {
+      "r": 0.8801,
+      "z_uncond": -16.4679,
+      "z_cond": 2.3549,
+      "p_cond": 0.01852600961765104
+    },
+    "CLSA_rs1570255_on_rs117463339": {
+      "r": 0.4244,
+      "z_uncond": -9.1431,
+      "z_cond": -0.7312,
+      "p_cond": 0.46465978980752637
+    },
+    "CLSA_reverse_rs117463339_on_rs145600547": {
+      "r": 0.8677,
+      "z_uncond": -19.982,
+      "z_cond": -11.9691,
+      "p_cond": 5.156823378739447e-33
+    },
+    "GCKD_rs74520652_on_rs117463339": {
+      "r": 0.8801,
+      "z_uncond": -13.8652,
+      "z_cond": 0.6863,
+      "p_cond": 0.492553162185978
+    },
+    "YangEUR_rs145600547_on_rs117463339": {
+      "r": 0.8677,
+      "z_uncond": -6.2385,
+      "z_cond": 2.4396,
+      "p_cond": 0.014702296534165969
+    },
+    "YangEUR_reverse_rs117463339_on_rs145600547": {
+      "r": 0.8677,
+      "z_uncond": -8.5869,
+      "z_cond": -6.3851,
+      "p_cond": 1.7133242323561172e-10
+    },
+    "sensitivity_r_zero_CLSA": 0.809,
+    "sensitivity_z_at_r_078": -0.94
+  },
+  "stepwise": {
+    "CLSA": {
+      "signals": [
+        {
+          "step": 1,
+          "rsid": "rs117463339",
+          "variant_label": "rs117463339",
+          "pos": 52514946,
+          "z": -19.98,
+          "z_uncond": -19.98,
+          "p_gwas": 7.89229e-89,
+          "beta": -0.90152,
+          "se": 0.0451165
+        },
+        {
+          "step": 2,
+          "rsid": "rs61744423",
+          "variant_label": "rs61744423",
+          "pos": 52457102,
+          "z": -9.02,
+          "z_uncond": -9.26,
+          "p_gwas": 2.11927e-20,
+          "beta": -0.417786,
+          "se": 0.045136
+        },
+        {
+          "step": 3,
+          "rsid": "rs113569986",
+          "variant_label": "rs113569986",
+          "pos": 52595817,
+          "z": -9.42,
+          "z_uncond": -8.01,
+          "p_gwas": 1.12147e-15,
+          "beta": -0.242728,
+          "se": 0.0302926
+        },
+        {
+          "step": 4,
+          "rsid": "rs141268117",
+          "variant_label": "rs141268117",
+          "pos": 52514929,
+          "z": -5.83,
+          "z_uncond": -4.92,
+          "p_gwas": 8.80772e-07,
+          "beta": -0.906982,
+          "se": 0.184475
+        }
+      ],
+      "stop": {
+        "z": -3.68,
+        "p_cond": 0.00023314334626195623,
+        "p_gwas": 0.0584906,
+        "rsid": "rs2644102",
+        "pos": 52425208
+      },
+      "variants_matched": 1563
+    },
+    "GCKD_plasma": {
+      "signals": [
+        {
+          "step": 1,
+          "rsid": "NA",
+          "variant_label": "rs117463339",
+          "pos": 52514946,
+          "z": -16.12,
+          "z_uncond": -16.12,
+          "p_gwas": 1.71496e-58,
+          "beta": -0.43312,
+          "se": 0.026861
+        },
+        {
+          "step": 2,
+          "rsid": "NA",
+          "variant_label": "rs61744423",
+          "pos": 52457102,
+          "z": -8.11,
+          "z_uncond": -8.3,
+          "p_gwas": 1.06466e-16,
+          "beta": -0.249789,
+          "se": 0.030105
+        },
+        {
+          "step": 3,
+          "rsid": "NA",
+          "variant_label": "chr14:52,431,949",
+          "pos": 52431949,
+          "z": -7.6,
+          "z_uncond": -11.86,
+          "p_gwas": 1.89408e-32,
+          "beta": -0.150951,
+          "se": 0.012727
+        }
+      ],
+      "stop": {
+        "z": -3.03,
+        "p_cond": 0.002465497397430417,
+        "p_gwas": 0.000124344,
+        "rsid": "NA",
+        "pos": 52384922
+      },
+      "variants_matched": 765
+    },
+    "Yang_EUR": {
+      "signals": [
+        {
+          "step": 1,
+          "rsid": "rs117463339",
+          "variant_label": "rs117463339",
+          "pos": 52514946,
+          "z": -8.59,
+          "z_uncond": -8.59,
+          "p_gwas": 1.6154741014619083e-17,
+          "beta": -0.0981368,
+          "se": 0.0114286
+        }
+      ],
+      "stop": {
+        "z": -5.1,
+        "p_cond": 3.392529344434649e-07,
+        "p_gwas": 2.028289768933067e-06,
+        "rsid": "rs781384",
+        "pos": 52446032
+      },
+      "variants_matched": 958
+    }
+  },
+  "eqtl_interval": {
+    "rs117463339": {
+      "ERO1A": {
+        "beta": -0.428151,
+        "p": 1.24338e-20
+      },
+      "TXNDC16": {
+        "beta": 0.0777251,
+        "p": 0.0906678
+      }
+    },
+    "rs145600547": {
+      "ERO1A": {
+        "beta": -0.501458,
+        "p": 8.40553e-30
+      },
+      "TXNDC16": {
+        "beta": 0.101356,
+        "p": 0.0220948
+      }
+    },
+    "rs74520652": {
+      "ERO1A": {
+        "beta": -0.488839,
+        "p": 2.06671e-28
+      },
+      "TXNDC16": {
+        "beta": 0.0986104,
+        "p": 0.0258948
+      }
+    },
+    "rs1570255": {
+      "ERO1A": {
+        "beta": -0.481648,
+        "p": 3.16644e-81
+      },
+      "TXNDC16": {
+        "beta": 0.0559342,
+        "p": 0.0288087
+      }
+    },
+    "rs113569986": {
+      "ERO1A": {
+        "beta": 0.193855,
+        "p": 1.19402e-11
+      },
+      "TXNDC16": {
+        "beta": -0.644585,
+        "p": 9.26678e-120
+      }
+    },
+    "rs7155490": {
+      "ERO1A": {
+        "beta": -0.105389,
+        "p": 1.93438e-07
+      },
+      "TXNDC16": {
+        "beta": -0.309618,
+        "p": 1.5864e-54
+      }
+    },
+    "rs61744423": {
+      "ERO1A": {
+        "beta": 0.219946,
+        "p": 2.96967e-07
+      },
+      "TXNDC16": {
+        "beta": -0.0972756,
+        "p": 0.0228404
+      }
+    },
+    "rs4901294": {
+      "ERO1A": {
+        "beta": -1.09885,
+        "p": 0.0
+      },
+      "TXNDC16": {
+        "beta": 0.0486576,
+        "p": 0.00950194
+      }
+    }
+  },
+  "coloc": {
+    "ERO1A": {
+      "H0": 0.0,
+      "H1": 1.1699318838635455e-75,
+      "H2": 0.0,
+      "H3": 1.0,
+      "H4": 5.878984177769923e-80,
+      "n": 871
+    },
+    "TXNDC16": {
+      "H0": 3.86299038432324e-197,
+      "H1": 1.169931883863346e-75,
+      "H2": 3.30123307018764e-122,
+      "H3": 1.0,
+      "H4": 2.2625742815101186e-67,
+      "n": 871
+    }
+  },
+  "open_targets": {
+    "CLSA_rs117463339_TXNDC16_L2G": 0.965,
+    "GCKD_rs117463339_TXNDC16_L2G": 0.964,
+    "METSIM_rs117463339_TXNDC16_L2G": 0.96,
+    "Feofanova_rs117463339_TXNDC16_L2G": 0.922,
+    "Hysi_5BT_rs117463339_TXNDC16_L2G": 0.961,
+    "urine6BT_rs145600547_ERO1A_L2G": 0.606,
+    "urine6BT_rs145600547_TXNDC16_L2G": 0.075
+  },
+  "string": {
+    "TXNDC16_FOXRED2": {
+      "combined": 0.989,
+      "experimental": 0.975
+    },
+    "TXNDC16_ERO1A": {
+      "combined": 0.402,
+      "experimental": 0.064
+    }
+  },
+  "verdict": "Hypothesis A favoured over B >> C; functional/activity contribution of ERO1A not excluded.",
+  "limitations": [
+    "1000G EUR LD approximation (r 95% CI 0.761–0.943)",
+    "GCKD/CLSA/METSIM individual genotypes unavailable",
+    "ERO1A enzyme H2O2 contribution not excluded by eQTL alone",
+    "No public EAS 6-BT GWAS (unverified/absent)",
+    "3D chromatin contact (Hi-C/ABC) not verified"
+  ]
+}

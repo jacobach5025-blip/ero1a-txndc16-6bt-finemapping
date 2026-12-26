@@ -1,0 +1,27 @@
+accession,trait,n,chromosome,position,rsid,p_value,method,pip,l2g_top,l2g_top_score,l2g_ERO1A,l2g_TXNDC16
+GCST90200201,6-bromotryptophan levels,8214,22,36450617,rs139938,4.414121150970459e-6,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXN2,0.175,0.0,0.0
+GCST90200201,6-bromotryptophan levels,8214,14,52431665,rs11623681,2.1280200481414795e-25,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXNDC16,0.479,0.057,0.479
+GCST90200201,6-bromotryptophan levels,8214,14,52514946,rs117463339,7.892145156860352e-89,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXNDC16,0.965,0.0,0.965
+GCST90200201,6-bromotryptophan levels,8214,22,36453305,rs11089789,3.76377010345459e-7,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXN2,0.154,0.0,0.0
+GCST90200201,6-bromotryptophan levels,8214,14,52457102,rs61744423,2.119183301925659e-20,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXNDC16,0.905,0.0,0.905
+GCST90200201,6-bromotryptophan levels,8214,14,52498432,rs12588865,5.708246231079102e-47,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXNDC16,0.542,0.0,0.542
+GCST90200201,6-bromotryptophan levels,8214,14,52514929,rs141268117,8.807920455932617e-7,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXNDC16,0.932,0.0,0.932
+GCST90200201,6-bromotryptophan levels,8214,11,67647176,rs7108760,6.29020357131958e-21,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,ACY3,0.916,0.0,0.0
+GCST90264725,Plasma 6-bromotryptophan levels in chronic kidney disease,4956,14,52514946,rs117463339,1.7166271209716797e-58,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXNDC16,0.964,0.0,0.964
+GCST90264725,Plasma 6-bromotryptophan levels in chronic kidney disease,4956,11,67645535,rs2290958,2.9529178142547607e-14,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,ACY3,0.96,0.0,0.0
+GCST90264725,Plasma 6-bromotryptophan levels in chronic kidney disease,4956,14,52457102,rs61744423,1.0654040575027466e-16,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXNDC16,0.905,0.0,0.905
+GCST90264725,Plasma 6-bromotryptophan levels in chronic kidney disease,4956,14,52491270,rs116919573,4.727798938751221e-8,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXNDC16,0.374,0.0,0.374
+GCST90264725,Plasma 6-bromotryptophan levels in chronic kidney disease,4956,22,36507049,rs146532334,2.4200000762939453e-12,PICS,PICS fine-mapped credible set extracted from summary statistics,FOXRED2,0.61,0.0,0.0
+GCST90139518,6-bromotryptophan levels,6136,11,67647174,rs7108759,6e-13,PICS,PICS fine-mapped credible set based on reported top hit,ACY3,0.896,0.0,0.0
+GCST90139518,6-bromotryptophan levels,6136,22,36478552,rs11089792,3e-14,PICS,PICS fine-mapped credible set based on reported top hit,TXN2,0.484,0.0,0.0
+GCST90139518,6-bromotryptophan levels,6136,14,52514946,rs117463339,7e-100,PICS,PICS fine-mapped credible set based on reported top hit,TXNDC16,0.96,0.0,0.96
+GCST90139518,6-bromotryptophan levels,6136,2,73319561,rs190742254,9e-19,PICS,PICS fine-mapped credible set based on reported top hit,EGR4,0.391,0.0,0.0
+GCST90616200,6-bromotryptophan metabolite level,2392,14,52446032,rs781384,1.9097481966018677e-6,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXNDC16,0.272,0.0,0.272
+GCST90616200,6-bromotryptophan metabolite level,2392,14,52514946,rs117463339,8.930961608886719e-18,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,TXNDC16,0.965,0.0,0.965
+GCST90203629,6-bromotryptophan levels,107,2,51044980,rs11889082,5.438985347747803e-9,SuSiE-inf,SuSiE fine-mapped credible set with out-of-sample LD,NRXN1,0.874,0.0,0.0
+GCST90300572,Metabolite levels (6-bromotryptophan),2431,14,52514946,rs117463339,3e-21,PICS,PICS fine-mapped credible set based on reported top hit,TXNDC16,0.922,0.0,0.922
+GCST90102849,5-bromotryptophan levels,8809,11,67647021,rs948445,4e-17,PICS,PICS fine-mapped credible set based on reported top hit,ACY3,0.91,0.0,0.0
+GCST90102849,5-bromotryptophan levels,8809,22,36460541,rs74277082,2e-22,PICS,PICS fine-mapped credible set based on reported top hit,FOXRED2,0.155,0.0,0.0
+GCST90102849,5-bromotryptophan levels,8809,14,52514946,rs117463339,6e-58,PICS,PICS fine-mapped credible set based on reported top hit,TXNDC16,0.961,0.0,0.961
+GCST010559,Urine 6-bromotryptophan levels in chronic kidney disease,4863,14,52648632,rs145600547,3e-13,PICS,PICS fine-mapped credible set based on reported top hit,ERO1A,0.606,0.606,0.075
+GCST010559,Urine 6-bromotryptophan levels in chronic kidney disease,4863,5,1188170,rs11133665,6e-12,PICS,PICS fine-mapped credible set based on reported top hit,SLC6A19,0.561,0.0,0.0

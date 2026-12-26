@@ -1,0 +1,12 @@
+accession,trait,N,population,pmid,author_year,lead_14q_signal,summary_stats_available
+GCST90139518,6-bromotryptophan levels,"6,136",Finnish (EUR),35347128,Yin 2022,"rs117463339 P=7×10⁻¹⁰⁰, β=−1.05 SD",no
+GCST90200201,6-bromotryptophan levels (CLSA),"8,214",European (Canada),36635386,Chen 2023,rs117463339 P=7.9×10⁻⁸⁹,yes
+GCST90201597,6-bromotryptophan levels,60,African (Canada),36635386,Chen 2023,none (power ≈ 0),yes
+GCST90203629,6-bromotryptophan levels,107,South Asian (Canada),36635386,Chen 2023,none (chr2 NRXN1 only),yes
+GCST90264725,Plasma 6-bromotryptophan levels in CKD,"4,956",European (GCKD),37277652,Schlosser 2023,rs117463339 P=1.7×10⁻⁵⁸,yes
+GCST90102849,5-bromotryptophan levels (Hysi),"8,809",European,35050183,Hysi 2022,"rs117463339 P=6×10⁻⁵⁸, β=−0.719",no
+GCST90300572,Metabolite levels (6-bromotryptophan),"2,431 discovery; replication 15,619 EUR + 1,734 HISP + 2,466 AA",Multi-ancestry (US),37253714,Feofanova 2023,rs117463339 P=3×10⁻²¹,no
+GCST90616200,6-bromotryptophan metabolite level,"2,392",European (US),40789849,Yang 2025,rs117463339 P=1.6×10⁻¹⁷,yes
+GCST90607828,6-bromotryptophan metabolite level,417,African American,40789849,Yang 2025,none,yes
+GCST010559,Urine 6-bromotryptophan levels in CKD,"4,863",European (GCKD),32572055,Sekula 2020,"rs145600547 P=3×10⁻¹³, β=−0.45",no
+GCST90264678,Urine 5-bromotryptophan levels in CKD,"2,802",European (GCKD),37277652,Schlosser 2023,no GW-significant; rs74520652 P=4.6×10⁻⁶,yes
