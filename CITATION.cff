@@ -1,0 +1,62 @@
+# 업데이트: 2026-12-26 13:55 KST
+cff-version: 1.2.0
+message: "If you use this manuscript, dataset or code, please cite this record and the prior ERFAD–ERp90 holo audit it builds on. DOI is a placeholder until a Zenodo deposit is made."
+type: software
+title: "Genetic Dissection of the 14q22.1 (TXNDC16–ERO1A) Locus for Human 6-Bromotryptophan: Conditional Regression, eQTL Colocalization, and Trans-Ancestry Design"
+abstract: >-
+  Reanalysis of public 6-bromotryptophan GWAS data at 14q22.1 (GWAS Catalog EFO_0800099, CLSA, GCKD plasma,
+  Yang 2025 EUR/AA, METSIM PheWeb), 1000 Genomes 30x LD, approximate conditional and stepwise regression,
+  INTERVAL/GTEx eQTL, coloc.abf, Open Targets credible-set L2G, STRING and gnomAD v4 frequencies.
+  The plasma 6-BT lead is TXNDC16 rs117463339 p.Ala180Gly in every adequately powered European cohort; the
+  ERO1A rs145600547 signal collapses after conditioning on rs117463339 (CLSA z -16.17 to +2.35), while
+  rs117463339 survives reverse conditioning (z -11.97). Stepwise independent signals are all TXNDC16-side.
+  Blood ERO1A eQTL lead rs4901294 is unrelated to 6-BT (CLSA P=0.084); coloc gives H3=1.00/H4~0. EAS
+  frequencies (rs117463339 0.35% vs rs145600547 2.33%) and weak EAS LD (r2 0.098) define a trans-ancestry
+  test. Verdict: hypothesis A (TXNDC16 causal, ERO1A largely LD shadow) favoured; independent ERO1A
+  activity/H2O2 contribution is not supported but not excluded; no EAS 6-BT GWAS exists; 3D contact unverified.
+authors:
+  - name: "Gilboda (@gilboda1), Ph.D."
+    alias: gilboda1
+version: "1.0.0"
+date-released: 2026-12-26
+license: CC-BY-4.0
+keywords:
+  - 6-bromotryptophan
+  - TXNDC16
+  - ERp90
+  - ERO1A
+  - FOXRED2
+  - ERFAD
+  - fine-mapping
+  - conditional regression
+  - linkage disequilibrium
+  - eQTL
+  - colocalization
+  - trans-ancestry
+  - Claude Conjecture 292
+  - 14q22.1
+# DOI PLACEHOLDER — no Zenodo deposit has been made for this v1.0.0 package.
+doi: "10.5281/zenodo.00000000"
+url: "https://github.com/jacobach5025-blip/ero1a-txndc16-6bt-finemapping"
+references:
+  - type: generic
+    title: "ERFAD–ERp90–FAD–NADPH holo complex at Claude Conjecture #292: AlphaFold 3 structure, conservation and the ERO1A–TXNDC16 LD check"
+    authors:
+      - name: "Gilboda (@gilboda1), Ph.D."
+        alias: gilboda1
+    date-released: 2026-12-26
+    version: "1.3.0"
+    doi: "10.5281/zenodo.25646247"
+    url: "https://doi.org/10.5281/zenodo.25646247"
+    notes: "Prior work (version DOI 10.5281/zenodo.25646247; Concept DOI 10.5281/zenodo.25646246) — this preprint builds on it."
+  - type: generic
+    title: "Claude Conjectures — Conjecture #292: Human ERFAD, a flavoprotein known for its role in protein degradation, may also brominate tryptophan"
+    date-released: 2026-12-17
+    url: "https://conjectures.claude.com/genome-gazing/292"
+  - type: generic
+    title: "Independent 3D structural, evolutionary, and secretome audit of human ERFAD (FOXRED2) and ERp90 (TXNDC16) as a candidate tryptophan 6-brominase"
+    authors:
+      - name: "Lucas Farias Rodrigues"
+    date-released: 2026-12-23
+    doi: "10.5281/zenodo.25575661"
+    url: "https://github.com/birnayt/erfad-structural-audit"
