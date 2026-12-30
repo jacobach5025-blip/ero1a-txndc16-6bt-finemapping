@@ -1,4 +1,4 @@
-# 업데이트: 2026-12-30 21:05 KST — v1.1.0 errata build (Thr186Pro / Glu486Lys nomenclature; coloc/z=+2.35/METSIM-rounding/4-signal framing; see README Errata). No DOI change beyond citing the v1.0.0 record DOI 10.5281/zenodo.25647942.
+# 업데이트: 2026-12-30 22:35 KST — v1.1.0 errata build (Thr186Pro / Glu486Lys nomenclature; coloc/z=+2.35/METSIM-rounding/4-signal framing; see README Errata). No DOI change beyond citing the v1.0.0 record DOI 10.5281/zenodo.25647942.
 cff-version: 1.2.0
 message: "If you use this manuscript, dataset or code, please cite this record (DOI: 10.5281/zenodo.25647942; Concept DOI: 10.5281/zenodo.25647941; Zenodo record: https://zenodo.org/records/25647942) and the prior ERFAD–ERp90 holo audit it builds on."
 type: software

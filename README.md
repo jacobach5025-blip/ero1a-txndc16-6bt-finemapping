@@ -7,11 +7,11 @@
 
 **Genetic Dissection of the 14q22.1 (TXNDC16–ERO1A) Locus for Human 6-Bromotryptophan: Conditional Regression, eQTL Colocalization, and Trans-Ancestry Design**
 
-**Author:** Gilboda (@gilboda1), **Ph.D.** · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561) · **Version 1.1.0 · 업데이트: 2026-12-30 21:05 KST** · **Status:** computational preprint (not peer reviewed; no new wet-lab data)
+**Author:** Gilboda (@gilboda1), **Ph.D.** · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561) · **Version 1.1.0 · 업데이트: 2026-12-30 22:35 KST** · **Status:** computational preprint (not peer reviewed; no new wet-lab data)
 
 **Builds on (prior work):** Gilboda (@gilboda1), *ERFAD–ERp90–FAD–NADPH holo complex at Claude Conjecture #292*, v1.3.0, Zenodo. **DOI: [`10.5281/zenodo.25646247`](https://doi.org/10.5281/zenodo.25646247)** · **Concept DOI:** [`10.5281/zenodo.25646246`](https://doi.org/10.5281/zenodo.25646246). The prior work established the ERFAD–ERp90 holoprotein context and the European LD between `ERO1A` `rs145600547` and `TXNDC16` `rs117463339`; this repository adds direct regional summary-statistic reanalysis, approximate conditional/stepwise regression, blood eQTL/coloc, L2G, gnomAD and trans-ancestry design.
 
-**This record (v1.0.0 → v1.1.0):** v1.0.0 **DOI: [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942)** · **Concept DOI:** [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941) · **Zenodo record:** [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942). **v1.1.0 (업데이트: 2026-12-30 21:05 KST)** is a local errata/correction build on top of v1.0.0; its Zenodo version DOI is not yet minted, so the v1.0.0 Version DOI stays the archive identifier until v1.1.0 is pushed and archived.
+**This record (v1.0.0 → v1.1.0):** v1.0.0 **DOI: [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942)** · **Concept DOI:** [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941) · **Zenodo record:** [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942). **v1.1.0 (업데이트: 2026-12-30 22:35 KST)** is an errata/correction build on top of v1.0.0 and is the live GitHub `main` build (pushed 2026-12-30); its Zenodo version DOI is not yet minted, so the v1.0.0 Version DOI stays the archive identifier until v1.1.0 is archived on Zenodo.
 
 > **Zenodo archive (v1.0.0).** This package is archived on Zenodo under version DOI [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942) (Concept DOI [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941), record [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942)). `CITATION.cff` carries the same DOI.
 
@@ -19,20 +19,20 @@
 
 ## Errata / Version history
 
-### v1.1.0 — 2026-12-30 21:05 KST (errata / correction build)
+### v1.1.0 — 2026-12-30 22:35 KST (errata / correction build)
 
-Six corrections, each verified against the primary records before editing (Ensembl VEP GRCh38; gnomAD v4 via Ensembl; PheWeb JSON; the repository's own `data/extracts/`), cross-referenced to **Paper 3 §3.2 (Table 1, nomenclature corrections)**:
+Six corrections, each verified against the primary records before editing (live Ensembl release 116, GRCh38.p14, MANE Select `ENST00000281741.9`, executed 2026-12-30; gnomAD v4 via Ensembl; PheWeb JSON; the repository's own `data/extracts/`), cross-referenced to **Paper 3 §3.2 (Table 1, nomenclature corrections)**. Each row states the exact **전 → 후 값** and whether the interpretive conclusion statement changed (**결론 변경 여부 (없음 / 있음)**). No association statistic, LD value or P value changed, and the overall hypothesis verdict (A > B ≫ C) is unchanged.
 
-| # | Item | v1.0.0 | v1.1.0 | Basis |
+| # | Item | 전 → 후 값 (v1.0.0 → v1.1.0) | 결론 변경 여부 (없음 / 있음) | Basis |
 |---|---|---|---|---|
-| 1 | `rs141268117-G` (6-BT effect allele) | p.Thr186Ser | **p.Thr186Pro** (codon Aca→Cca) | Ensembl VEP ENST00000281741 (GRCh38). The separate **A** allele (gnomAD exome 3 alleles, 2.1×10⁻⁶) is p.Thr186Ser (Aca→Tca) and is not the 6-BT signal allele. Paper 3 §3.2 Table 1. |
-| 2 | `rs7155490-T` (common allele, 16.2 % NFE / 32.5 % EAS) | p.Glu486Ter (stop_gained) | **p.Glu486Lys** (Gaa→Aaa) | Ensembl VEP: T = missense E/K; the stop-gained allele is the separate ultra-rare **A** (gnomAD exome 9 alleles, 6.2×10⁻⁶). A 16–33 % allele cannot be a stop-gain. Paper 3 §3.2 Table 1. |
-| 3 | Colocalisation H3 = 1.00 / H4 ≈ 0 (headline 4; MANUSCRIPT Table 6) | "supporting evidence for hypothesis A" | **Distinct causal variants; non-informative for distinguishing direct coding causality** (consistent with, not proof of, hypothesis A) | coloc.abf under a single-causal-variant prior (`results/coloc.csv`: H3 = 1.000, H4 = 5.9×10⁻⁸⁰ / 2.3×10⁻⁶⁷). |
-| 4 | `z = +2.35` (P = 0.019, "sign reversal") headline | presented as a sign reversal | Softened to match the body caveat: the conditional-z **sign is undetermined** across the EUR LD bootstrap CI (r 0.761–0.943, which includes r = 0.809 where z = 0; z ranges ≈ −1.5 to +8.0); the residual never supports a same-direction independent ERO1A effect | `results/verified_numbers.json → conditional.sensitivity_r_zero_CLSA = 0.809`. |
-| 5 | METSIM PheWeb β = −1.0 | quoted without qualification | Added PheWeb rounding footnote where cited: PheWeb displays β rounded (1–2 decimals), so `rs117463339`, `rs145600547` and `rs74520652` all read −1.0 although SEs (0.049 / 0.048 / 0.048) and P values differ | `data/extracts/metsim_manhattan_C100020414.json`. |
-| 6 | Summary framing | implied a single causal variant (`rs117463339`) | Clarified: **four independent signals at the TXNDC16 locus** in CLSA (`rs117463339`, `rs61744423`, `rs113569986`, `rs141268117`), not "`rs117463339` sole causal" | `results/verified_numbers.json → stepwise.CLSA`. |
+| 1 | `rs141268117-G` (6-BT effect allele) | p.Thr186Ser (T/S) → **p.Thr186Pro** (T/P; codon Aca→Cca) | 없음 | **Ensembl release 116 · MANE Select `ENST00000281741.9` (GRCh38.p14; NM_020784.3) · executed 2026-12-30** (live Ensembl VEP). The separate **A** allele (gnomAD exome 3 alleles, 2.1×10⁻⁶) is p.Thr186Ser (Aca→Tca) and is not the 6-BT signal allele. Paper 3 §3.2 Table 1. |
+| 2 | `rs7155490-T` (common allele, 16.2 % NFE / 32.5 % EAS) | p.Glu486Ter (stop_gained) → **p.Glu486Lys** (Gaa→Aaa) | 없음 | **Ensembl release 116 · MANE Select `ENST00000281741.9` (GRCh38.p14; NM_020784.3) · executed 2026-12-30** (live Ensembl VEP): T = missense E/K; the stop-gained allele is the separate ultra-rare **A** (gnomAD exome 9 alleles, 6.2×10⁻⁶). A 16–33 % allele cannot be a stop-gain. Paper 3 §3.2 Table 1. |
+| 3 | Colocalisation H3 = 1.00 / H4 ≈ 0 (headline 4; MANUSCRIPT Table 6) | "supporting evidence for hypothesis A" → **distinct causal variants; non-informative for distinguishing direct coding causality** (consistent with, not proof of, hypothesis A); H3/H4 values unchanged | **있음** (coloc 해석; 전체 가설 A 우위 판정은 유지) | coloc.abf under a single-causal-variant prior (`results/coloc.csv`: H3 = 1.000, H4 = 5.9×10⁻⁸⁰ / 2.3×10⁻⁶⁷). |
+| 4 | `z = +2.35` (P = 0.019, "sign reversal") headline | "sign reversal" headline → **conditional-z sign undetermined** across the EUR LD bootstrap CI (r 0.761–0.943, includes r = 0.809 where z = 0; z ranges ≈ −1.5 to +8.0); the residual never supports a same-direction independent ERO1A effect; z/P values unchanged | **있음** (해석·표현; 전체 판정은 유지) | `results/verified_numbers.json → conditional.sensitivity_r_zero_CLSA = 0.809`; `sensitivity_z_at_r_078 = −0.94`. |
+| 5 | METSIM PheWeb β = −1.0 | unqualified β = −1.0 → β = −1.0 **with PheWeb display-rounding footnote** (rounded 1–2 decimals; `rs117463339`, `rs145600547`, `rs74520652` all read −1.0 although SEs 0.049 / 0.048 / 0.048 and P values differ) | 없음 | `data/extracts/metsim_manhattan_C100020414.json`. |
+| 6 | Summary framing | implied a single causal variant (`rs117463339`) → **four independent signals at the TXNDC16 locus** in CLSA (`rs117463339`, `rs61744423`, `rs113569986`, `rs141268117`), not "`rs117463339` sole causal" | **있음** (요약 결론 표현; 전체 가설 A 우위 판정은 유지) | `results/verified_numbers.json → stepwise.CLSA`. |
 
-Also updated in the same build: `scripts/reproduce_results.py` and `data/extracts/key_variants_summary14.csv` (variant annotations), `scripts/make_figures.py` and Figures 1–3 (labels T186P / E486K), `results/*` and `results/summary_tables.md` (regenerated), `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `CITATION.cff`. No association statistic, LD value, P value or conclusion changed. **Version history:** v1.0.0 (2026-12-26 13:52 KST, first public build); **v1.1.0 (2026-12-30 21:05 KST, this errata build)**.
+Also updated in the same build: `scripts/reproduce_results.py` and `data/extracts/key_variants_summary14.csv` (variant annotations), `scripts/make_figures.py` and Figures 1–3 (labels T186P / E486K), `results/*` and `results/summary_tables.md` (regenerated), `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `CITATION.cff`. No association statistic, LD value or P value changed; the overall hypothesis verdict is unchanged, while the interpretive statements in rows 3, 4 and 6 are explicitly corrected (flagged 있음). **Version history:** v1.0.0 (2026-12-26 13:52 KST, first public build); **v1.1.0 (2026-12-30 22:35 KST, this errata build)**.
 
 ---
 
@@ -139,7 +139,7 @@ Coordinates are GRCh38. Effect alleles and other alleles follow the source analy
 
 ## 국문 요약
 
-**「14q22.1(TXNDC16–ERO1A) 6-브로모트립토판 유전신호의 미세해부: 조건부 회귀·eQTL 공동위치·범인종 설계」** — Gilboda (@gilboda1), **Ph.D.** · ORCID 0009-0007-7658-6561 · v1.1.0 · **업데이트: 2026-12-30 21:05 KST** · 제2편 공식 DOI **`10.5281/zenodo.25647942`**(v1.0.0; Concept `10.5281/zenodo.25647941`, Zenodo record `https://zenodo.org/records/25647942`; v1.1.0 정정 빌드 — Zenodo 버전 DOI는 아직 발급 전) · 제1편 공식 DOI **`10.5281/zenodo.25646247`**(v1.3.0, Concept `10.5281/zenodo.25646246`)의 후속 독립 프리프린트.
+**「14q22.1(TXNDC16–ERO1A) 6-브로모트립토판 유전신호의 미세해부: 조건부 회귀·eQTL 공동위치·범인종 설계」** — Gilboda (@gilboda1), **Ph.D.** · ORCID 0009-0007-7658-6561 · v1.1.0 · **업데이트: 2026-12-30 22:35 KST** · 제2편 공식 DOI **`10.5281/zenodo.25647942`**(v1.0.0; Concept `10.5281/zenodo.25647941`, Zenodo record `https://zenodo.org/records/25647942`; v1.1.0 정정 빌드 — Zenodo 버전 DOI는 아직 발급 전) · 제1편 공식 DOI **`10.5281/zenodo.25646247`**(v1.3.0, Concept `10.5281/zenodo.25646246`)의 후속 독립 프리프린트.
 
 ### 핵심 결론
 

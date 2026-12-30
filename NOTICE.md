@@ -1,8 +1,8 @@
 # NOTICE — attribution, source-data terms and licence scope
 
-**Version 1.1.0 · 업데이트: 2026-12-30 21:05 KST**
+**Version 1.1.0 · 업데이트: 2026-12-30 22:35 KST**
 
-> **v1.1.0 errata note (2026-12-30 21:05 KST).** This correction build fixes `rs141268117-G` = p.Thr186Pro (not Thr186Ser), `rs7155490-T` = p.Glu486Lys (not Glu486Ter), and reframes coloc H3 = 1.00, the conditional z = +2.35 sign, the METSIM PheWeb β = −1.0 rounding and the "four independent TXNDC16 signals" summary; see README.md Errata and Paper 3 §3.2 Table 1. Version 1.0.0 remains the archived record (DOI 10.5281/zenodo.25647942); a v1.1.0 Zenodo DOI is pending.
+> **v1.1.0 errata note (2026-12-30 22:35 KST).** This correction build fixes `rs141268117-G` = p.Thr186Pro (not Thr186Ser), `rs7155490-T` = p.Glu486Lys (not Glu486Ter), and reframes coloc H3 = 1.00, the conditional z = +2.35 sign, the METSIM PheWeb β = −1.0 rounding and the "four independent TXNDC16 signals" summary; see README.md Errata and Paper 3 §3.2 Table 1. Version 1.0.0 remains the archived record (DOI 10.5281/zenodo.25647942); a v1.1.0 Zenodo DOI is pending.
 
 ## 1. Scope
 

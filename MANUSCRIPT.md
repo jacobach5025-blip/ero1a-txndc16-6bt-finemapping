@@ -2,12 +2,12 @@
 
 **Author:** Gilboda (@gilboda1), Ph.D.  
 **Affiliation:** Independent researcher (open-science computational study)  
-**Version:** 1.1.0 · **업데이트: 2026-12-30 21:05 KST**  
+**Version:** 1.1.0 · **업데이트: 2026-12-30 22:35 KST**  
 **Preprint status:** Not peer reviewed; computational reanalysis of public data, no new wet-lab experiments  
 **Prior work:** Gilboda (@gilboda1). *ERFAD–ERp90–FAD–NADPH holo complex at Claude Conjecture #292*, v1.3.0, Zenodo. **DOI: 10.5281/zenodo.25646247** (Concept DOI: 10.5281/zenodo.25646246)  
 **Repository package:** `publish/ero1a-txndc16-6bt-finemapping/` · **Licence:** manuscript, tables and figures CC BY 4.0; code MIT
 
-> **Errata — v1.1.0 (업데이트: 2026-12-30 21:05 KST).** Correction build on v1.0.0 (six corrections, full table in §8 Errata and version history; cross-referenced to Paper 3 §3.2 Table 1): (1) `rs141268117-G` = **p.Thr186Pro**, not Thr186Ser (the ultra-rare A allele, gnomAD exome 3 alleles, 2.1×10⁻⁶, is p.Thr186Ser); (2) `rs7155490-T` (16.2 % NFE / 32.5 % EAS) = **p.Glu486Lys**, not Glu486Ter (the ultra-rare A allele, 9 alleles, 6.2×10⁻⁶, is p.Glu486Ter); (3) coloc H3 = 1.00 / H4 ≈ 0 reframed as **distinct causal variants; non-informative for distinguishing direct coding causality** (consistent with, not proof of, hypothesis A); (4) the `z = +2.35` sign-reversal headline softened — the conditional-z sign is **undetermined** across the EUR LD CI (0.761–0.943 includes r = 0.809 where z = 0); the residual never supports a same-direction independent ERO1A effect; (5) **METSIM PheWeb rounding footnote** added for β = −1.0; (6) summary framed as **four independent signals at the TXNDC16 locus**, not a single causal variant. No association statistic, LD value, P value or conclusion changed.
+> **Errata — v1.1.0 (업데이트: 2026-12-30 22:35 KST).** Correction build on v1.0.0 (six corrections, full table in §8 Errata and version history; cross-referenced to Paper 3 §3.2 Table 1): (1) `rs141268117-G` = **p.Thr186Pro**, not Thr186Ser (Ensembl release 116 · MANE Select `ENST00000281741.9` · dated 2026-12-30) (the ultra-rare A allele, gnomAD exome 3 alleles, 2.1×10⁻⁶, is p.Thr186Ser); (2) `rs7155490-T` (16.2 % NFE / 32.5 % EAS) = **p.Glu486Lys**, not Glu486Ter (the ultra-rare A allele, 9 alleles, 6.2×10⁻⁶, is p.Glu486Ter); (3) coloc H3 = 1.00 / H4 ≈ 0 reframed as **distinct causal variants; non-informative for distinguishing direct coding causality** (consistent with, not proof of, hypothesis A); (4) the `z = +2.35` sign-reversal headline softened — the conditional-z sign is **undetermined** across the EUR LD CI (0.761–0.943 includes r = 0.809 where z = 0); the residual never supports a same-direction independent ERO1A effect; (5) **METSIM PheWeb rounding footnote** added for β = −1.0; (6) summary framed as **four independent signals at the TXNDC16 locus**, not a single causal variant. No association statistic, LD value or P value changed; the overall hypothesis verdict is unchanged, while the interpretive statements in rows 3, 4 and 6 are explicitly corrected (flagged 있음).
 
 ---
 
@@ -277,20 +277,20 @@ python3 scripts/make_figures.py
 
 ## 8. Errata and version history
 
-### v1.1.0 — 업데이트: 2026-12-30 21:05 KST (errata / correction build on v1.0.0)
+### v1.1.0 — 업데이트: 2026-12-30 22:35 KST (errata / correction build on v1.0.0)
 
-Each correction was verified against the primary records before editing (Ensembl VEP GRCh38; gnomAD v4 via Ensembl; the METSIM PheWeb JSON; the repository's own `data/extracts/`), and is cross-referenced to **Paper 3 §3.2 (Table 1, nomenclature corrections)**.
+Each correction was verified against the primary records before editing (live Ensembl release 116, GRCh38.p14, MANE Select `ENST00000281741.9`, executed 2026-12-30; gnomAD v4 via Ensembl; the METSIM PheWeb JSON; the repository's own `data/extracts/`), and is cross-referenced to **Paper 3 §3.2 (Table 1, nomenclature corrections)**. Each row states the exact **전 → 후 값** and whether the interpretive conclusion statement changed (**결론 변경 여부 (없음 / 있음)**). No association statistic, LD value or P value changed; the overall hypothesis verdict (A > B ≫ C) is unchanged.
 
-| # | Item | v1.0.0 | v1.1.0 | Basis |
+| # | Item | 전 → 후 값 (v1.0.0 → v1.1.0) | 결론 변경 여부 (없음 / 있음) | Basis |
 |---|---|---|---|---|
-| 1 | `rs141268117-G` (6-BT effect allele) | p.Thr186Ser | **p.Thr186Pro** (codon Aca→Cca) | Ensembl VEP ENST00000281741. The separate **A** allele (gnomAD exome 3 alleles, 2.1×10⁻⁶) is p.Thr186Ser (Aca→Tca) and is not the 6-BT signal allele. Paper 3 §3.2 Table 1. |
-| 2 | `rs7155490-T` (common allele, 16.2 % NFE / 32.5 % EAS) | p.Glu486Ter (stop_gained) | **p.Glu486Lys** (Gaa→Aaa) | Ensembl VEP: T = missense E/K; the stop-gained allele is the separate ultra-rare **A** (gnomAD exome 9 alleles, 6.2×10⁻⁶). A 16–33 % allele cannot be a stop-gain. Paper 3 §3.2 Table 1. |
-| 3 | Colocalisation H3 = 1.00 / H4 ≈ 0 (headline 4; Table 6) | presented as supporting hypothesis A | **Distinct causal variants; non-informative for distinguishing direct coding causality** (consistent with, not proof of, hypothesis A) | `results/coloc.csv`: H3 = 1.000; H4 = 5.9×10⁻⁸⁰ (ERO1A), 2.3×10⁻⁶⁷ (TXNDC16). |
-| 4 | `z = +2.35` (P = 0.019) "sign reversal" | headline presented the sign reversal without caveat | Softened to match the body caveat: the conditional-z **sign is undetermined** across the EUR LD bootstrap CI (r 0.761–0.943; z = 0 at r = 0.809; z ≈ −1.5 to +8.0); the residual never supports a same-direction independent ERO1A effect | `results/verified_numbers.json → conditional.sensitivity_r_zero_CLSA = 0.809`; `sensitivity_z_at_r_078 = −0.94`. |
-| 5 | METSIM PheWeb β = −1.0 | quoted without qualification | PheWeb rounding footnote added (Table 2, footnote a; headline 1; abstract): `rs117463339`, `rs145600547` and `rs74520652` all display −1.0 although SEs (0.049 / 0.048 / 0.048) and P values differ | `data/extracts/metsim_manhattan_C100020414.json`. |
-| 6 | Summary framing | implied a single causal variant (`rs117463339`) | Clarified: **four independent signals at the TXNDC16 locus** in CLSA (`rs117463339`, `rs61744423`, `rs113569986`, `rs141268117`), not "`rs117463339` sole causal" | `results/verified_numbers.json → stepwise.CLSA`. |
+| 1 | `rs141268117-G` (6-BT effect allele) | p.Thr186Ser (T/S) → **p.Thr186Pro** (T/P; codon Aca→Cca) | 없음 | **Ensembl release 116 · MANE Select `ENST00000281741.9` (GRCh38.p14; NM_020784.3) · executed 2026-12-30** (live Ensembl VEP). The separate **A** allele (gnomAD exome 3 alleles, 2.1×10⁻⁶) is p.Thr186Ser (Aca→Tca) and is not the 6-BT signal allele. Paper 3 §3.2 Table 1. |
+| 2 | `rs7155490-T` (common allele, 16.2 % NFE / 32.5 % EAS) | p.Glu486Ter (stop_gained) → **p.Glu486Lys** (Gaa→Aaa) | 없음 | **Ensembl release 116 · MANE Select `ENST00000281741.9` (GRCh38.p14; NM_020784.3) · executed 2026-12-30** (live Ensembl VEP): T = missense E/K; the stop-gained allele is the separate ultra-rare **A** (gnomAD exome 9 alleles, 6.2×10⁻⁶). A 16–33 % allele cannot be a stop-gain. Paper 3 §3.2 Table 1. |
+| 3 | Colocalisation H3 = 1.00 / H4 ≈ 0 (headline 4; Table 6) | "supporting evidence for hypothesis A" → **distinct causal variants; non-informative for distinguishing direct coding causality** (consistent with, not proof of, hypothesis A); H3/H4 values unchanged | **있음** (coloc 해석; 전체 가설 A 우위 판정은 유지) | `results/coloc.csv`: H3 = 1.000; H4 = 5.9×10⁻⁸⁰ (ERO1A), 2.3×10⁻⁶⁷ (TXNDC16). |
+| 4 | `z = +2.35` (P = 0.019) "sign reversal" | headline presented the sign reversal without caveat → **conditional-z sign undetermined** across the EUR LD bootstrap CI (r 0.761–0.943; z = 0 at r = 0.809; z ≈ −1.5 to +8.0); the residual never supports a same-direction independent ERO1A effect; z/P values unchanged | **있음** (해석·표현; 전체 판정은 유지) | `results/verified_numbers.json → conditional.sensitivity_r_zero_CLSA = 0.809`; `sensitivity_z_at_r_078 = −0.94`. |
+| 5 | METSIM PheWeb β = −1.0 | quoted without qualification → **PheWeb rounding footnote added** (Table 2, footnote a; headline 1; abstract): `rs117463339`, `rs145600547` and `rs74520652` all display −1.0 although SEs (0.049 / 0.048 / 0.048) and P values differ | 없음 | `data/extracts/metsim_manhattan_C100020414.json`. |
+| 6 | Summary framing | implied a single causal variant (`rs117463339`) → **four independent signals at the TXNDC16 locus** in CLSA (`rs117463339`, `rs61744423`, `rs113569986`, `rs141268117`), not "`rs117463339` sole causal" | **있음** (요약 결론 표현; 전체 가설 A 우위 판정은 유지) | `results/verified_numbers.json → stepwise.CLSA`. |
 
-**Files updated in the v1.1.0 build:** `MANUSCRIPT.md` (this file), `README.md`, `MANUSCRIPT_KO.pdf` (rebuilt), `CITATION.cff`, `scripts/reproduce_results.py`, `scripts/make_figures.py`, `data/extracts/key_variants_summary14.csv`, `results/*` (regenerated: `verified_numbers.json`, `summary_tables.md`, `gnomad_frequencies.csv`), `figures/fig1–fig3` (labels T186P / E486K). No association statistic, LD value, P value or conclusion changed. **Version history:** v1.0.0 — 2026-12-26 13:52 KST (first public build); **v1.1.0 — 2026-12-30 21:05 KST (this errata build)**.
+**Files updated in the v1.1.0 build:** `MANUSCRIPT.md` (this file), `README.md`, `MANUSCRIPT_KO.pdf` (rebuilt), `CITATION.cff`, `scripts/reproduce_results.py`, `scripts/make_figures.py`, `data/extracts/key_variants_summary14.csv`, `results/*` (regenerated: `verified_numbers.json`, `summary_tables.md`, `gnomad_frequencies.csv`), `figures/fig1–fig3` (labels T186P / E486K). No association statistic, LD value or P value changed; the overall hypothesis verdict is unchanged, while the interpretive statements in rows 3, 4 and 6 are explicitly corrected (flagged 있음). **Version history:** v1.0.0 — 2026-12-26 13:52 KST (first public build); **v1.1.0 — 2026-12-30 22:35 KST (this errata build)**.
 
 ---
 
@@ -300,7 +300,7 @@ Each correction was verified against the primary records before editing (Ensembl
 |---|---|
 | Title | Genetic Dissection of the 14q22.1 (TXNDC16–ERO1A) Locus for Human 6-Bromotryptophan |
 | Version | 1.1.0 |
-| **업데이트** | **2026-12-30 21:05 KST** |
+| **업데이트** | **2026-12-30 22:35 KST** |
 | Author | Gilboda (@gilboda1), Ph.D. |
 | Prior work | Gilboda (@gilboda1), ERFAD–ERp90–FAD–NADPH holo audit, v1.3.0, doi:10.5281/zenodo.25646247 |
 | Data date | 2026-12-26 (KST) |
