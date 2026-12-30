@@ -7,26 +7,47 @@
 
 **Genetic Dissection of the 14q22.1 (TXNDC16–ERO1A) Locus for Human 6-Bromotryptophan: Conditional Regression, eQTL Colocalization, and Trans-Ancestry Design**
 
-**Author:** Gilboda (@gilboda1), **Ph.D.** · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561) · **Version 1.0.0 · 업데이트: 2026-12-26 19:10 KST** · **Status:** computational preprint (not peer reviewed; no new wet-lab data)
+**Author:** Gilboda (@gilboda1), **Ph.D.** · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561) · **Version 1.1.0 · 업데이트: 2026-12-30 21:05 KST** · **Status:** computational preprint (not peer reviewed; no new wet-lab data)
 
 **Builds on (prior work):** Gilboda (@gilboda1), *ERFAD–ERp90–FAD–NADPH holo complex at Claude Conjecture #292*, v1.3.0, Zenodo. **DOI: [`10.5281/zenodo.25646247`](https://doi.org/10.5281/zenodo.25646247)** · **Concept DOI:** [`10.5281/zenodo.25646246`](https://doi.org/10.5281/zenodo.25646246). The prior work established the ERFAD–ERp90 holoprotein context and the European LD between `ERO1A` `rs145600547` and `TXNDC16` `rs117463339`; this repository adds direct regional summary-statistic reanalysis, approximate conditional/stepwise regression, blood eQTL/coloc, L2G, gnomAD and trans-ancestry design.
 
-**This record (v1.0.0):** **DOI: [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942)** · **Concept DOI:** [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941) · **Zenodo record:** [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942)
+**This record (v1.0.0 → v1.1.0):** v1.0.0 **DOI: [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942)** · **Concept DOI:** [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941) · **Zenodo record:** [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942). **v1.1.0 (업데이트: 2026-12-30 21:05 KST)** is a local errata/correction build on top of v1.0.0; its Zenodo version DOI is not yet minted, so the v1.0.0 Version DOI stays the archive identifier until v1.1.0 is pushed and archived.
 
 > **Zenodo archive (v1.0.0).** This package is archived on Zenodo under version DOI [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942) (Concept DOI [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941), record [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942)). `CITATION.cff` carries the same DOI.
 
 ---
 
+## Errata / Version history
+
+### v1.1.0 — 2026-12-30 21:05 KST (errata / correction build)
+
+Six corrections, each verified against the primary records before editing (Ensembl VEP GRCh38; gnomAD v4 via Ensembl; PheWeb JSON; the repository's own `data/extracts/`), cross-referenced to **Paper 3 §3.2 (Table 1, nomenclature corrections)**:
+
+| # | Item | v1.0.0 | v1.1.0 | Basis |
+|---|---|---|---|---|
+| 1 | `rs141268117-G` (6-BT effect allele) | p.Thr186Ser | **p.Thr186Pro** (codon Aca→Cca) | Ensembl VEP ENST00000281741 (GRCh38). The separate **A** allele (gnomAD exome 3 alleles, 2.1×10⁻⁶) is p.Thr186Ser (Aca→Tca) and is not the 6-BT signal allele. Paper 3 §3.2 Table 1. |
+| 2 | `rs7155490-T` (common allele, 16.2 % NFE / 32.5 % EAS) | p.Glu486Ter (stop_gained) | **p.Glu486Lys** (Gaa→Aaa) | Ensembl VEP: T = missense E/K; the stop-gained allele is the separate ultra-rare **A** (gnomAD exome 9 alleles, 6.2×10⁻⁶). A 16–33 % allele cannot be a stop-gain. Paper 3 §3.2 Table 1. |
+| 3 | Colocalisation H3 = 1.00 / H4 ≈ 0 (headline 4; MANUSCRIPT Table 6) | "supporting evidence for hypothesis A" | **Distinct causal variants; non-informative for distinguishing direct coding causality** (consistent with, not proof of, hypothesis A) | coloc.abf under a single-causal-variant prior (`results/coloc.csv`: H3 = 1.000, H4 = 5.9×10⁻⁸⁰ / 2.3×10⁻⁶⁷). |
+| 4 | `z = +2.35` (P = 0.019, "sign reversal") headline | presented as a sign reversal | Softened to match the body caveat: the conditional-z **sign is undetermined** across the EUR LD bootstrap CI (r 0.761–0.943, which includes r = 0.809 where z = 0; z ranges ≈ −1.5 to +8.0); the residual never supports a same-direction independent ERO1A effect | `results/verified_numbers.json → conditional.sensitivity_r_zero_CLSA = 0.809`. |
+| 5 | METSIM PheWeb β = −1.0 | quoted without qualification | Added PheWeb rounding footnote where cited: PheWeb displays β rounded (1–2 decimals), so `rs117463339`, `rs145600547` and `rs74520652` all read −1.0 although SEs (0.049 / 0.048 / 0.048) and P values differ | `data/extracts/metsim_manhattan_C100020414.json`. |
+| 6 | Summary framing | implied a single causal variant (`rs117463339`) | Clarified: **four independent signals at the TXNDC16 locus** in CLSA (`rs117463339`, `rs61744423`, `rs113569986`, `rs141268117`), not "`rs117463339` sole causal" | `results/verified_numbers.json → stepwise.CLSA`. |
+
+Also updated in the same build: `scripts/reproduce_results.py` and `data/extracts/key_variants_summary14.csv` (variant annotations), `scripts/make_figures.py` and Figures 1–3 (labels T186P / E486K), `results/*` and `results/summary_tables.md` (regenerated), `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `CITATION.cff`. No association statistic, LD value, P value or conclusion changed. **Version history:** v1.0.0 (2026-12-26 13:52 KST, first public build); **v1.1.0 (2026-12-30 21:05 KST, this errata build)**.
+
+---
+
 ## Headline findings
 
-1. **The 14q22.1 plasma 6-BT peak is always `TXNDC16` in adequately powered European cohorts.** Lead `rs117463339` p.Ala180Gly: CLSA β = −0.902 (P = 7.9×10⁻⁸⁹); GCKD plasma β = −0.433 (P = 1.7×10⁻⁵⁸); METSIM β = −1.0 (P = 6.8×10⁻¹⁰⁰); Yang EUR P = 1.6×10⁻¹⁷; Feofanova P = 3×10⁻²¹; Hysi 5-BT P = 6×10⁻⁵⁸. No EAS 6-BT GWAS exists (GWAS Catalog `EFO_0800099` = 9 studies; EAS = 0).
-2. **The `ERO1A` signal collapses after conditioning on `rs117463339`.** In CLSA, `rs145600547`: z = −16.17 → **+2.35** (P = 0.019, sign reversal); `rs74520652`: −16.47 → +2.35; `rs1570255`: −9.14 → −0.73. GCKD plasma `rs74520652`: −13.87 → +0.69. Yang EUR `rs145600547`: −6.24 → +2.44. Reverse conditioning retains `rs117463339` (z = −11.97, P = 5.2×10⁻³³).
-3. **Stepwise independent signals are all `TXNDC16`-side.** CLSA: `rs117463339` (Ala180Gly) → `rs61744423` (Asp564Gly) → `rs113569986` (GPR137C intron; TXNDC16 eQTL lead) → `rs141268117` (Thr186Ser). GCKD: `rs117463339` → `rs61744423` → chr14:52,431,949. No `ERO1A` variant appears.
-4. **eQTLs split by gene.** INTERVAL blood: `rs117463339` / `rs145600547` / `rs74520652` are ERO1A eQTLs, not TXNDC16 eQTLs; the strongest ERO1A eQTL variant `rs4901294` is unrelated to 6-BT (CLSA P = 0.084); `rs113569986` is the TXNDC16 eQTL lead and a 6-BT signal. Colocalization: **H3 = 1.00 / H4 ≈ 0** for both genes.
+1. **The 14q22.1 plasma 6-BT peak is always `TXNDC16` in adequately powered European cohorts.** Lead `rs117463339` p.Ala180Gly: CLSA β = −0.902 (P = 7.9×10⁻⁸⁹); GCKD plasma β = −0.433 (P = 1.7×10⁻⁵⁸); METSIM β = −1.0† (P = 6.8×10⁻¹⁰⁰); Yang EUR P = 1.6×10⁻¹⁷; Feofanova P = 3×10⁻²¹; Hysi 5-BT P = 6×10⁻⁵⁸. No EAS 6-BT GWAS exists (GWAS Catalog `EFO_0800099` = 9 studies; EAS = 0).
+2. **The `ERO1A` signal collapses after conditioning on `rs117463339`.** In CLSA, `rs145600547`: z = −16.17 → **+2.35** (P = 0.019); `rs74520652`: −16.47 → +2.35; `rs1570255`: −9.14 → −0.73. GCKD plasma `rs74520652`: −13.87 → +0.69. Yang EUR `rs145600547`: −6.24 → +2.44; reverse conditioning retains `rs117463339` (z = −11.97, P = 5.2×10⁻³³). **Caveat (v1.1.0):** the nominal positive conditional z is not a determined sign reversal — across the EUR LD bootstrap CI (r 0.761–0.943, which includes r = 0.809 where z = 0) the conditional z ranges from about −1.5 to +8.0; what holds across the range is that the residual **never supports a same-direction independent ERO1A effect**.
+3. **Stepwise independent signals are all `TXNDC16`-side — four independent signals at the TXNDC16 locus.** CLSA: `rs117463339` (Ala180Gly) → `rs61744423` (Asp564Gly) → `rs113569986` (GPR137C intron; TXNDC16 eQTL lead) → `rs141268117` (Thr186Pro). GCKD: `rs117463339` → `rs61744423` → chr14:52,431,949. No `ERO1A` variant appears. These are four independent signals at the locus, not a single sole causal variant (`rs141268117` is rare, CLSA EAF 0.18 %).
+4. **eQTLs split by gene.** INTERVAL blood: `rs117463339` / `rs145600547` / `rs74520652` are ERO1A eQTLs, not TXNDC16 eQTLs; the strongest ERO1A eQTL variant `rs4901294` is unrelated to 6-BT (CLSA P = 0.084); `rs113569986` is the TXNDC16 eQTL lead and a 6-BT signal. Colocalization: **H3 = 1.00 / H4 ≈ 0** for both genes → **distinct causal variants**; under the single-causal-variant prior coloc is **non-informative for distinguishing direct coding causality** from an LD shadow (consistent with, not proof of, hypothesis A).
 5. **Gene prioritisation and interaction data agree.** Open Targets L2G for plasma 6-BT credible sets: TXNDC16 0.90–0.97; max ERO1A 0.057. STRING: TXNDC16–FOXRED2 0.989 (experimental 0.975) vs TXNDC16–ERO1A 0.402 (experimental 0.064).
 6. **EAS is the natural experiment.** gnomAD v4 EAS frequencies: `rs117463339` 0.35%, `rs61744423` 0%, `rs141268117` 0%, `rs145600547` 2.33%. 1000G LD r² (`rs117463339`–`rs145600547`): **EUR 0.721–0.753** (Phase 3 / 30×; r bootstrap 95% CI 0.761–0.943) vs **EAS 0.098** (Phase 3) / 0.160 (30×).
 
-**Verdict.** Hypothesis A (`TXNDC16` causal; `ERO1A` largely an LD shadow) is favoured; hypothesis B (independent ERO1A activity/H₂O₂ contribution) is not supported by available genetics but is **not excluded** by expression eQTLs; hypothesis C is near-refuted. See `MANUSCRIPT.md` §3.9.
+† **METSIM PheWeb rounding.** PheWeb displays β rounded (1–2 decimals): `rs117463339`, `rs145600547` and `rs74520652` all show β = −1.0 although their SEs (0.049 / 0.048 / 0.048) and P values (6.8×10⁻¹⁰⁰ / 8.9×10⁻⁹⁶ / 8.5×10⁻⁹⁶) differ — the identical −1.0 is a rounding artefact, not an equal effect size.
+
+**Verdict.** Hypothesis A (`TXNDC16` causal; `ERO1A` largely an LD shadow) is favoured; hypothesis B (independent ERO1A activity/H₂O₂ contribution) is not supported by available genetics but is **not excluded** by expression eQTLs; hypothesis C is near-refuted. Four independent signals at the `TXNDC16` locus are retained (not a single causal variant), the residual never supports a same-direction independent `ERO1A` effect, and the coloc result (H3 = 1.00) is non-informative on shared coding causality. See `MANUSCRIPT.md` §3.9.
 
 **Explicit limitations.** No public EAS 6-BT GWAS; 1000G reference-panel LD approximation; GCKD/CLSA/METSIM individual genotypes unavailable; GCKD plasma/urine summary files have no indel; coloc single-causal-variant assumption; ERO1A enzyme activity cannot be excluded by eQTL alone; 3D chromatin contact (Hi-C/ABC/PCHi-C) not verified; pQTL not available; urine 6-BT has no summary statistics and an inconsistent analyte label (Metabolon COMP 53242).
 
@@ -94,14 +115,15 @@ Coordinates are GRCh38. Effect alleles and other alleles follow the source analy
                   and Trans-Ancestry Design},
   year         = {2026},
   month        = dec,
-  version      = {1.0.0},
+  version      = {1.1.0},
   note         = {Computational preprint; not peer reviewed. Builds on the prior
-                  ERFAD--ERp90 holo audit, doi:10.5281/zenodo.25646247},
+                  ERFAD--ERp90 holo audit, doi:10.5281/zenodo.25646247. v1.1.0 errata build;
+                  v1.0.0 record DOI 10.5281/zenodo.25647942},
   doi          = {10.5281/zenodo.25647942}
 }
 ```
 
-**Version DOI:** [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942) (v1.0.0) · **Concept DOI:** [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941) · **Zenodo record:** [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942). **Prior work DOI:** [`10.5281/zenodo.25646247`](https://doi.org/10.5281/zenodo.25646247) (v1.3.0) · **Concept DOI:** [`10.5281/zenodo.25646246`](https://doi.org/10.5281/zenodo.25646246).
+**Version DOI:** [`10.5281/zenodo.25647942`](https://doi.org/10.5281/zenodo.25647942) (v1.0.0; v1.1.0 Zenodo DOI pending) · **Concept DOI:** [`10.5281/zenodo.25647941`](https://doi.org/10.5281/zenodo.25647941) · **Zenodo record:** [`https://zenodo.org/records/25647942`](https://zenodo.org/records/25647942). **Prior work DOI:** [`10.5281/zenodo.25646247`](https://doi.org/10.5281/zenodo.25646247) (v1.3.0) · **Concept DOI:** [`10.5281/zenodo.25646246`](https://doi.org/10.5281/zenodo.25646246).
 
 **Author ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
 
@@ -117,16 +139,18 @@ Coordinates are GRCh38. Effect alleles and other alleles follow the source analy
 
 ## 국문 요약
 
-**「14q22.1(TXNDC16–ERO1A) 6-브로모트립토판 유전신호의 미세해부: 조건부 회귀·eQTL 공동위치·범인종 설계」** — Gilboda (@gilboda1), **Ph.D.** · ORCID 0009-0007-7658-6561 · v1.0.0 · **업데이트: 2026-12-26 19:10 KST** · 제2편 공식 DOI **`10.5281/zenodo.25647942`**(Concept `10.5281/zenodo.25647941`, Zenodo record `https://zenodo.org/records/25647942`) · 제1편 공식 DOI **`10.5281/zenodo.25646247`**(v1.3.0, Concept `10.5281/zenodo.25646246`)의 후속 독립 프리프린트.
+**「14q22.1(TXNDC16–ERO1A) 6-브로모트립토판 유전신호의 미세해부: 조건부 회귀·eQTL 공동위치·범인종 설계」** — Gilboda (@gilboda1), **Ph.D.** · ORCID 0009-0007-7658-6561 · v1.1.0 · **업데이트: 2026-12-30 21:05 KST** · 제2편 공식 DOI **`10.5281/zenodo.25647942`**(v1.0.0; Concept `10.5281/zenodo.25647941`, Zenodo record `https://zenodo.org/records/25647942`; v1.1.0 정정 빌드 — Zenodo 버전 DOI는 아직 발급 전) · 제1편 공식 DOI **`10.5281/zenodo.25646247`**(v1.3.0, Concept `10.5281/zenodo.25646246`)의 후속 독립 프리프린트.
 
 ### 핵심 결론
 
-1. **14q 혈장 6-BT 신호는 언제나 TXNDC16이 리드한다.** `rs117463339`(Ala180Gly): CLSA β=−0.902(P=7.9×10⁻⁸⁹), GCKD 혈장 β=−0.433(P=1.7×10⁻⁵⁸), METSIM β=−1.0(P=6.8×10⁻¹⁰⁰), Yang EUR P=1.6×10⁻¹⁷.
-2. **ERO1A 신호는 `rs117463339` 조건부 보정 후 붕괴한다.** CLSA `rs145600547` z=−16.17→**+2.35**(P=0.019, 부호 반전), `rs74520652` −16.47→+2.35, `rs1570255` −9.14→−0.73; 역조건부 `rs117463339` z=−11.97(P=5.2×10⁻³³) 생존.
-3. **Stepwise 독립신호 4개는 모두 TXNDC16 쪽** — `rs117463339` → `rs61744423` → `rs113569986` → `rs141268117`. ERO1A 변이는 어느 단계에도 진입하지 않는다.
-4. **eQTL 방향 분리.** INTERVAL 전혈에서 6-BT 리드 변이들은 ERO1A eQTL이지만, ERO1A eQTL 1차 변이 `rs4901294`는 6-BT와 무관(CLSA P=0.084). `rs113569986`은 TXNDC16 eQTL 리드이자 독립 6-BT 신호. coloc은 두 유전자 모두 **H3=1.00 / H4≈0**.
+1. **14q 혈장 6-BT 신호는 언제나 TXNDC16이 리드한다.** `rs117463339`(Ala180Gly): CLSA β=−0.902(P=7.9×10⁻⁸⁹), GCKD 혈장 β=−0.433(P=1.7×10⁻⁵⁸), METSIM β=−1.0†(P=6.8×10⁻¹⁰⁰, PheWeb 반올림값), Yang EUR P=1.6×10⁻¹⁷.
+2. **ERO1A 신호는 `rs117463339` 조건부 보정 후 붕괴한다.** CLSA `rs145600547` z=−16.17→**+2.35**(P=0.019), `rs74520652` −16.47→+2.35, `rs1570255` −9.14→−0.73; 역조건부 `rs117463339` z=−11.97(P=5.2×10⁻³³) 생존. **주의(v1.1.0):** 조건부 z의 부호는 EUR LD 부트스트랩 CI(r 0.761–0.943; r=0.809에서 z=0) 안에서 −1.5~+8.0으로 미결정이며, 잔차는 동일 방향의 독립 ERO1A 효과를 지지하지 않는다.
+3. **Stepwise 독립신호 4개는 모두 TXNDC16 쪽 — TXNDC16 좌위의 독립신호이며 단일 인과 변이는 아니다.** `rs117463339` → `rs61744423` → `rs113569986` → `rs141268117`(Thr186Pro; CLSA EAF 0.18%). ERO1A 변이는 어느 단계에도 진입하지 않는다.
+4. **eQTL 방향 분리.** INTERVAL 전혈에서 6-BT 리드 변이들은 ERO1A eQTL이지만, ERO1A eQTL 1차 변이 `rs4901294`는 6-BT와 무관(CLSA P=0.084). `rs113569986`은 TXNDC16 eQTL 리드이자 독립 6-BT 신호. coloc은 두 유전자 모두 **H3=1.00 / H4≈0** — 별개 인과 변이를 뜻하며, 단일 인과 변이 가정 아래 직접 코딩 인과성을 가리는 데는 정보가 없다(일관적일 뿐 증거 아님).
 5. **L2G·상호작용.** Open Targets 혈장 6-BT credible set L2G는 TXNDC16 0.90–0.97(ERO1A 최고 0.057). STRING TXNDC16–FOXRED2 0.989(실험 0.975) vs TXNDC16–ERO1A 0.402(실험 0.064).
 6. **EAS가 자연실험.** gnomAD v4 EAS에서 `rs117463339` 0.35%, `rs61744423`·`rs141268117` 0%, `rs145600547` 2.33%; 1000G LD r² EUR 0.721–0.753 vs EAS 0.098. 공개 EAS 6-BT GWAS는 0건(`[미확인=부재 확인]`).
+
+† **METSIM PheWeb 반올림.** PheWeb β는 1–2자리로 반올림 표시되어 `rs117463339`·`rs145600547`·`rs74520652`가 모두 β=−1.0으로 보이지만 SE(0.049/0.048/0.048)와 P값은 다르다 — 동일한 −1.0은 반올림 때문이다.
 
 ### 정직한 한계
 

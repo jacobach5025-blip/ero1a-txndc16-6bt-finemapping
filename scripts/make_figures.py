@@ -63,8 +63,8 @@ GENES = [
 VARIANTS = {
     "rs61744423": (52_457_102, "D564G", "TXNDC16"),
     "rs117463339": (52_514_946, "A180G", "TXNDC16"),
-    "rs141268117": (52_514_929, "T186S", "TXNDC16"),
-    "rs7155490": (52_470_537, "E486*", "TXNDC16"),
+    "rs141268117": (52_514_929, "T186P", "TXNDC16"),
+    "rs7155490": (52_470_537, "E486K", "TXNDC16"),
     "rs113569986": (52_595_817, "rs113569986", "eQTL"),
     "rs74520652": (52_634_212, "rs74520652", "proxy"),
     "rs145600547": (52_648_632, "rs145600547", "ERO1A"),
@@ -213,7 +213,7 @@ def fig1():
     # variant ticks along bottom (tiered labels keep the 15-kb-span pair readable)
     shown = [
         ("rs61744423", 52.457102, "D564G", -0.16, 0.0, "center", NAVY),
-        ("rs117463339/rs141268117", 52.514939, "A180G / T186S", -0.16, 0.0, "center", NAVY),
+        ("rs117463339/rs141268117", 52.514939, "A180G / T186P", -0.16, 0.0, "center", NAVY),
         ("rs113569986", 52.595817, "eQTL", -0.16, 0.0, "center", NAVY2),
         ("rs74520652", 52.634212, "proxy", -0.37, -0.004, "right", TERRA),
         ("rs145600547", 52.648632, "ERO1A", -0.16, 0.004, "left", TERRA),
@@ -268,10 +268,10 @@ def fig2():
         "rs145600547": "rs145600547 · ERO1A indel",
         "rs74520652": "rs74520652 · GPR137C proxy",
         "rs1570255": "rs1570255 · ERO1A intron",
-        "rs7155490": "rs7155490 · TXNDC16 E486*",
+        "rs7155490": "rs7155490 · TXNDC16 E486K",
         "rs61744423": "rs61744423 · TXNDC16 D564G",
         "rs113569986": "rs113569986 · TXNDC16 eQTL",
-        "rs141268117": "rs141268117 · TXNDC16 T186S",
+        "rs141268117": "rs141268117 · TXNDC16 T186P",
     }
     fig, (axA, axB) = plt.subplots(1, 2, figsize=(7.6, 4.25), dpi=300,
                                    gridspec_kw={"width_ratios": [1.48, 1.0], "wspace": 0.38})
@@ -335,7 +335,7 @@ def fig2():
             axB.scatter([i + xoff], [z], s=48, color=col, edgecolor="white", lw=0.7, zorder=4)
             name = {
                 "rs117463339": "A180G", "rs61744423": "D564G", "rs113569986": "eQTL",
-                "rs141268117": "T186S", "chr14:52,431,949": "3′UTR", "NA": "—",
+                "rs141268117": "T186P", "chr14:52,431,949": "3′UTR", "NA": "—",
             }.get(s.get("variant_label", s["rsid"]), s.get("variant_label", s["rsid"]))
             # stagger dense middle-step labels so text does not touch
             dy = {1: 0.5, 2: 0.5, 3: 2.1, 4: 0.5}.get(s["step"], 0.5)
@@ -378,7 +378,7 @@ def fig3():
     vlist = ["rs117463339", "rs145600547", "rs74520652", "rs1570255",
              "rs113569986", "rs7155490", "rs4901294"]
     labels = ["rs117463339\nA180G", "rs145600547\nERO1A indel", "rs74520652\nproxy",
-              "rs1570255\nERO1A intron", "rs113569986\nTXNDC16 eQTL", "rs7155490\nE486*",
+              "rs1570255\nERO1A intron", "rs113569986\nTXNDC16 eQTL", "rs7155490\nE486K",
               "rs4901294\nERO1A eQTL L1"]
     yv = np.arange(len(vlist))[::-1]
     for k, (rs, lab) in enumerate(zip(vlist, labels)):
@@ -444,7 +444,7 @@ def fig3():
     # ---- Panel C: gnomADg frequencies
     gsel = ["rs117463339", "rs61744423", "rs141268117", "rs7155490", "rs113569986",
             "rs74520652", "rs145600547", "rs1570255"]
-    glab = ["A180G", "D564G", "T186S", "E486*", "eQTL", "rs74520652", "ERO1A indel", "rs1570255"]
+    glab = ["A180G", "D564G", "T186P", "E486K", "eQTL", "rs74520652", "ERO1A indel", "rs1570255"]
     gmap = {r["rsid"]: r for r in gnomad}
     xg = np.arange(len(gsel))
     w = 0.26

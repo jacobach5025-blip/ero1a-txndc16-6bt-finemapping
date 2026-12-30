@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Genetic Dissection of the 14q22.1 (TXNDC16-ERO1A) Locus for Human 6-Bromotryptophan",
-    "version": "1.0.0",
-    "update": "2026-12-26 13:52 KST",
+    "version": "1.1.0",
+    "update": "2026-12-30 21:05 KST",
     "assembly": "GRCh38",
     "prior_work_doi": "10.5281/zenodo.25646247"
   },
@@ -11,6 +11,12 @@
     "eas_6bt_gwas": 0,
     "afr_6bt_max_n": 417
   },
+  "nomenclature_v1_1_0": {
+    "rs141268117_G": "p.Thr186Pro (codon Aca>Cca; Ensembl VEP ENST00000281741); rs141268117-A (gnomAD exome 3 alleles, 2.1e-6) is p.Thr186Ser, not the 6-BT effect allele",
+    "rs7155490_T": "p.Glu486Lys (Gaa>Aaa); rs7155490-A (gnomAD exome 9 alleles, 6.2e-6) is p.Glu486Ter",
+    "source": "Ensembl VEP (GRCh38) queried 2026-12-30; corrected in v1.1.0, see Paper 3 §3.2 Table 1"
+  },
+  "metsim_pheweb_beta_rounding_note": "PheWeb 6-BT beta values are displayed rounded (1-2 decimals): rs117463339, rs145600547 and rs74520652 all show beta=-1.0 although SEs (0.049/0.048/0.048) and P values (6.8e-100/8.9e-96/8.5e-96) differ",
   "lead_variants": {
     "TXNDC16_Ala180Gly_rs117463339": {
       "pos": 52514946,
@@ -53,7 +59,7 @@
       "gnomADg_EAS": 0.02331,
       "gnomADg_NFE": 0.03698
     },
-    "TXNDC16_Glu486Ter_rs7155490": {
+    "TXNDC16_Glu486Lys_rs7155490": {
       "pos": 52470537,
       "CLSA_beta": -0.297,
       "p": 2.8e-46,
@@ -65,7 +71,7 @@
       "p": 2.1e-20,
       "gnomADg_EAS": 0.0
     },
-    "TXNDC16_Thr186Ser_rs141268117": {
+    "TXNDC16_Thr186Pro_rs141268117": {
       "pos": 52514929,
       "CLSA_beta": -0.907,
       "p": 8.8e-07,
@@ -385,7 +391,7 @@
       "experimental": 0.064
     }
   },
-  "verdict": "Hypothesis A favoured over B >> C; functional/activity contribution of ERO1A not excluded.",
+  "verdict": "Hypothesis A favoured over B >> C; functional/activity contribution of ERO1A not excluded. CLSA stepwise analysis retains four independent signals at the TXNDC16 locus (not a single sole causal variant). Coloc H3=1.00/H4~0 means distinct causal variants (non-informative for distinguishing direct coding causality). Conditional z for rs145600547 (+2.35) has undetermined sign across the EUR LD bootstrap CI (0.761-0.943; z=0 at r=0.809).",
   "limitations": [
     "1000G EUR LD approximation (r 95% CI 0.761–0.943)",
     "GCKD/CLSA/METSIM individual genotypes unavailable",
